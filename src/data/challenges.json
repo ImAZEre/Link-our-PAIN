@@ -1,0 +1,2547 @@
+{
+  "schemaVersion": 1,
+  "note": "Catalogue utilisateur. Tetris n'a que des défis faciles.",
+  "challenges": [
+    {
+      "id": "checkers-easy-01",
+      "gameId": "checkers",
+      "difficulty": "easy",
+      "title": "Première prise : Capturer 3 pions adverses dans une partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-easy-02",
+      "gameId": "checkers",
+      "difficulty": "easy",
+      "title": "Couronnement : Transformer un de tes pions en Dame.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-easy-03",
+      "gameId": "checkers",
+      "difficulty": "easy",
+      "title": "Double saut : Réaliser une prise multiple de 2 pions en un seul coup.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-easy-04",
+      "gameId": "checkers",
+      "difficulty": "easy",
+      "title": "Défense de base : Jouer 3 coups consécutifs sans perdre aucun pion.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-easy-05",
+      "gameId": "checkers",
+      "difficulty": "easy",
+      "title": "Victoire débutant : Gagner une partie contre l'IA niveau 1.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-easy-06",
+      "gameId": "checkers",
+      "difficulty": "easy",
+      "title": "Avance groupée : Amener 3 de tes pions dans la moitié de terrain adverse.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-easy-07",
+      "gameId": "checkers",
+      "difficulty": "easy",
+      "title": "Échange équitable : Réaliser 3 échanges de pions dans une partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-easy-08",
+      "gameId": "checkers",
+      "difficulty": "easy",
+      "title": "Dame active : Capturer au moins 2 pions adverses avec ta Dame.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-easy-09",
+      "gameId": "checkers",
+      "difficulty": "easy",
+      "title": "Sprint tactique : Résoudre 3 puzzles sur Lidraughts.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-medium-01",
+      "gameId": "checkers",
+      "difficulty": "medium",
+      "title": "Triple prise : Réaliser une rafle (prise multiple) d'au moins 3 pions en un seul coup.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-medium-02",
+      "gameId": "checkers",
+      "difficulty": "medium",
+      "title": "Victoire confirmée : Gagner deux parties contre un joueur en ligne.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-medium-03",
+      "gameId": "checkers",
+      "difficulty": "medium",
+      "title": "Double Dame : Avoir 2 Dames simultanément sur le plateau.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-medium-04",
+      "gameId": "checkers",
+      "difficulty": "medium",
+      "title": "Série de puzzles : Résoudre 6 puzzles sur Lidraughts.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-medium-05",
+      "gameId": "checkers",
+      "difficulty": "medium",
+      "title": "Chasseur de Dame : Capturer une Dame adverse.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-medium-06",
+      "gameId": "checkers",
+      "difficulty": "medium",
+      "title": "Victoire rapide : Gagner une partie en cadence Blitz (3+0 ou 5+0).",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-medium-07",
+      "gameId": "checkers",
+      "difficulty": "medium",
+      "title": "Blocage : Coincer au moins 2 pions adverses qui ne peuvent plus bouger.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-medium-08",
+      "gameId": "checkers",
+      "difficulty": "medium",
+      "title": "Sans Dame adverse : Gagner une partie sans laisser l'adversaire faire une seule Dame.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-medium-09",
+      "gameId": "checkers",
+      "difficulty": "medium",
+      "title": "Sacrifice gagnant : Donner volontairement 1 pion pour en reprendre 2 ou plus au coup suivant.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-hard-01",
+      "gameId": "checkers",
+      "difficulty": "hard",
+      "title": "Quadruple rafle : Réaliser une rafle de 4 pions (ou plus) en un seul coup.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-hard-02",
+      "gameId": "checkers",
+      "difficulty": "hard",
+      "title": "Victoire sans Dame : Gagner une partie sans jamais créer de Dame.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-hard-03",
+      "gameId": "checkers",
+      "difficulty": "hard",
+      "title": "Doublé aux Dames : Gagner 2 parties d'affilée contre des joueurs ou IA niveau 3+.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-hard-04",
+      "gameId": "checkers",
+      "difficulty": "hard",
+      "title": "IA Niveau 4 : Battre l'IA niveau 4 sur Lidraughts.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-hard-05",
+      "gameId": "checkers",
+      "difficulty": "hard",
+      "title": "Perfection tactique : Résoudre 8 puzzles d'affilée sans erreur sur Lidraughts.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-hard-06",
+      "gameId": "checkers",
+      "difficulty": "hard",
+      "title": "Armada de Dames : Avoir 3 Dames simultanément sur le plateau et gagner.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-hard-07",
+      "gameId": "checkers",
+      "difficulty": "hard",
+      "title": "Remontada : Gagner une partie après avoir eu au moins 2 pions de retard.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-hard-08",
+      "gameId": "checkers",
+      "difficulty": "hard",
+      "title": "Victoire éclair : Gagner une partie en moins de 2 minutes au chrono.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-hard-09",
+      "gameId": "checkers",
+      "difficulty": "hard",
+      "title": "Écrasement total : Terminer la partie avec au moins 6 pions/Dames encore en jeu.",
+      "honorSystem": true
+    },
+    {
+      "id": "checkers-hard-10",
+      "gameId": "checkers",
+      "difficulty": "hard",
+      "title": "Bullet Dames : Gagner une partie en cadence Bullet (1+0 ou 2+1).",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-easy-01",
+      "gameId": "chess",
+      "difficulty": "easy",
+      "title": "Échauffement tactique : Résoudre 5 puzzles tactiques d'affilée.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-easy-02",
+      "gameId": "chess",
+      "difficulty": "easy",
+      "title": "Mise à l'abri : Faire un roque (petit ou grand) avant le 10e coup dans une partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-easy-03",
+      "gameId": "chess",
+      "difficulty": "easy",
+      "title": "Chasseur de pions : Capturer au moins 4 pions adverses dans une même partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-easy-04",
+      "gameId": "chess",
+      "difficulty": "easy",
+      "title": "Fourchette simple : Réussir une fourchette avec un Cavalier ou un Pion en partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-easy-05",
+      "gameId": "chess",
+      "difficulty": "easy",
+      "title": "Échec au roi : Mettre le roi adverse en échec 3 fois dans une même partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-easy-06",
+      "gameId": "chess",
+      "difficulty": "easy",
+      "title": "Victoire contre l'IA : Battre un bot avec au moins 0.5 fois ton elo.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-easy-07",
+      "gameId": "chess",
+      "difficulty": "easy",
+      "title": "Promotion : Promouvoir un pion en Dame dans une partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-easy-08",
+      "gameId": "chess",
+      "difficulty": "easy",
+      "title": "Échange de Dames : Forcer l'échange des Dames avant le 15e coup et continuer la partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-easy-09",
+      "gameId": "chess",
+      "difficulty": "easy",
+      "title": "Développement rapide : Sortir ses 2 Cavaliers et ses 2 Fous avant le 10e coup et gagner la game.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-medium-01",
+      "gameId": "chess",
+      "difficulty": "medium",
+      "title": "Série de puzzles : Résoudre 20 puzzles tactiques (avec au moins 8 réussites).",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-medium-02",
+      "gameId": "chess",
+      "difficulty": "medium",
+      "title": "Victoire Blitz : Gagner deux parties en cadence Blitz (3+0, 3+2 ou 5+0) contre un joueur.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-medium-03",
+      "gameId": "chess",
+      "difficulty": "medium",
+      "title": "Faire un échec et mat.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-medium-04",
+      "gameId": "chess",
+      "difficulty": "medium",
+      "title": "Sans perdre la Dame : Gagner une partie sans jamais perdre sa Dame.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-medium-05",
+      "gameId": "chess",
+      "difficulty": "medium",
+      "title": "Double menace : Réussir une attaque à la découverte ou un clouage qui gagne une pièce.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-medium-06",
+      "gameId": "chess",
+      "difficulty": "medium",
+      "title": "Victoire Bullet : Gagner 3 parties de suite en Bullet (1+0 ou 2+1).",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-medium-07",
+      "gameId": "chess",
+      "difficulty": "medium",
+      "title": "Prise en passant : Réaliser une prise en passant légale en partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-medium-08",
+      "gameId": "chess",
+      "difficulty": "medium",
+      "title": "Grand Roque : Gagner une partie après avoir fait un Grand Roque.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-hard-01",
+      "gameId": "chess",
+      "difficulty": "hard",
+      "title": "Série parfaite : Réussir 10 puzzles tactiques d'affilée sans aucune erreur.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-hard-02",
+      "gameId": "chess",
+      "difficulty": "hard",
+      "title": "Mat au Cavalier ou Fou : Donner le coup de mat final avec un Cavalier, un Fou ou un Pion.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-hard-03",
+      "gameId": "chess",
+      "difficulty": "hard",
+      "title": "Puzzle Storm 25+ : Atteindre un score de 25 ou plus en Puzzle Storm (Lichess) ou Puzzle Rush.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-hard-04",
+      "gameId": "chess",
+      "difficulty": "hard",
+      "title": "Doublé victorieux : Gagner 4 parties Blitz ou Bullet d'affilée.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-hard-05",
+      "gameId": "chess",
+      "difficulty": "hard",
+      "title": "Sans roquer : Gagner une partie contre un joueur sans jamais roquer.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-hard-06",
+      "gameId": "chess",
+      "difficulty": "hard",
+      "title": "Sacrifice de Dame : Gagner une partie après avoir sacrifié (ou perdu) sa Dame avant le 20e coup.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-hard-07",
+      "gameId": "chess",
+      "difficulty": "hard",
+      "title": "Mat éclair : Gagner une partie par échec et mat en moins de 20 coups.",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-hard-08",
+      "gameId": "chess",
+      "difficulty": "hard",
+      "title": "IA Niveau 5 : Battre l'IA niveau 5 sur Lichess (ou un bot 1500+ sur Chess.com).",
+      "honorSystem": true
+    },
+    {
+      "id": "chess-hard-09",
+      "gameId": "chess",
+      "difficulty": "hard",
+      "title": "Précision chirurgicale : Gagner une partie avec 0 gaffe et plus de 80 % de précision selon l'analyse.",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-easy-01",
+      "gameId": "cuphead",
+      "difficulty": "easy",
+      "title": "Potager nettoyé : Battre The Root Pack (les légumes) en mode Normal ou Simple.",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-easy-02",
+      "gameId": "cuphead",
+      "difficulty": "easy",
+      "title": "Boule de slime : Battre Goopy Le Grande en mode Simple ou Normal.",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-easy-03",
+      "gameId": "cuphead",
+      "difficulty": "easy",
+      "title": "Première parade : Réussir 5 parades (Parry) au cours d'un même combat ou niveau.",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-easy-04",
+      "gameId": "cuphead",
+      "difficulty": "easy",
+      "title": "Coureur de forêt : Terminer le niveau Run & Gun 'Forest Follies'.",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-easy-05",
+      "gameId": "cuphead",
+      "difficulty": "easy",
+      "title": "Pièces en poche : Récupérer au moins 3 pièces d'or dans un niveau Run & Gun.",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-easy-06",
+      "gameId": "cuphead",
+      "difficulty": "easy",
+      "title": "Super prêt : Charger et déclencher une Super Art (5 cartes) contre un boss.",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-easy-07",
+      "gameId": "cuphead",
+      "difficulty": "easy",
+      "title": "Chasseur de grenouilles : Atteindre la phase finale (machine à sous) contre Ribby & Croaks.",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-medium-01",
+      "gameId": "cuphead",
+      "difficulty": "medium",
+      "title": "Note A : Obtenir au moins le rang A- sur n'importe quel boss en mode Normal ou facile.",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-medium-02",
+      "gameId": "cuphead",
+      "difficulty": "medium",
+      "title": "Sans dégâts phase 1 : Passer les 2 premières phases d'un boss de l'Île 1 sans perdre un seul PV.",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-medium-03",
+      "gameId": "cuphead",
+      "difficulty": "medium",
+      "title": "Run & Gun propre : Terminer un gun and run sans mourir.",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-medium-04",
+      "gameId": "cuphead",
+      "difficulty": "medium",
+      "title": "Maître de la parade : Réussir 10 parades au cours d'une même tentative de boss ou niveau.",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-medium-05",
+      "gameId": "cuphead",
+      "difficulty": "medium",
+      "title": "Tir de base : Battre n'importe quel boss en utilisant uniquement le tir Peashooter (bleu).",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-hard-01",
+      "gameId": "cuphead",
+      "difficulty": "hard",
+      "title": "Rang A+ ou S : Obtenir un rang A+ (Normal) ou S (Expert) sur un boss.",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-hard-02",
+      "gameId": "cuphead",
+      "difficulty": "hard",
+      "title": "No-Hit Boss : Battre n'importe quel boss en mode Normal sans prendre un seul dégât (3/3 PV).",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-hard-03",
+      "gameId": "cuphead",
+      "difficulty": "hard",
+      "title": "Pacifiste Run & Gun : Terminer un niveau Run & Gun sans tuer aucun ennemi.",
+      "honorSystem": true
+    },
+    {
+      "id": "cuphead-hard-04",
+      "gameId": "cuphead",
+      "difficulty": "hard",
+      "title": "Double victoire : Battre 2 boss différents de l'Île 1 à la suite en mode Normal.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-easy-01",
+      "gameId": "hollowknight",
+      "difficulty": "easy",
+      "title": "Chasseur de Geo : Récolter 250 Geo sans mourir.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-easy-02",
+      "gameId": "hollowknight",
+      "difficulty": "easy",
+      "title": "Libérateur : Sauver une larve (Grub) emprisonnée.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-easy-03",
+      "gameId": "hollowknight",
+      "difficulty": "easy",
+      "title": "Vengeur : Battre un ennemi géant (ex: Garde de coque / Husk Guard).",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-easy-04",
+      "gameId": "hollowknight",
+      "difficulty": "easy",
+      "title": "Plein d'âme : Remplir ta jauge d'Âme au maximum.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-easy-05",
+      "gameId": "hollowknight",
+      "difficulty": "easy",
+      "title": "Voyageur : Utiliser une Station de Coléoptère pour changer de zone et explorer 5 salles.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-easy-06",
+      "gameId": "hollowknight",
+      "difficulty": "easy",
+      "title": "Premier duel : Vaincre la Mère Gruz (Gruz Mother) ou le Faux Chevalier (False Knight).",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-easy-07",
+      "gameId": "hollowknight",
+      "difficulty": "easy",
+      "title": "Économiste : Trouver un coffre ou un tas de Geo caché.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-medium-01",
+      "gameId": "hollowknight",
+      "difficulty": "medium",
+      "title": "Poche pleine : Récolter 750 Geo d'une traite sans mourir.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-medium-02",
+      "gameId": "hollowknight",
+      "difficulty": "medium",
+      "title": "Sans soin : Traverser toute une zone complète (d'un banc à un autre loin) sans jamais se soigner.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-medium-03",
+      "gameId": "hollowknight",
+      "difficulty": "medium",
+      "title": "Dames Mantes : Battre les Dames Mantes (Mantis Lords).",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-medium-04",
+      "gameId": "hollowknight",
+      "difficulty": "medium",
+      "title": "Colisée - Épreuve 1 : Terminer l'Épreuve du Guerrier au Colisée des Fous.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-medium-05",
+      "gameId": "hollowknight",
+      "difficulty": "medium",
+      "title": "Sans charmes : Battre n'importe quel boss sans aucun charme équipé.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-hard-01",
+      "gameId": "hollowknight",
+      "difficulty": "hard",
+      "title": "Bats Hornet Sentinel.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-hard-02",
+      "gameId": "hollowknight",
+      "difficulty": "hard",
+      "title": "Obtiens les Monarch Wings.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-hard-03",
+      "gameId": "hollowknight",
+      "difficulty": "hard",
+      "title": "Bats un Dreamer ou atteins un Dreamer.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-hard-04",
+      "gameId": "hollowknight",
+      "difficulty": "hard",
+      "title": "Termine le Path of Pain (ou White Palace si Path trop long: bats 2 boss d'affilée).",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-hard-05",
+      "gameId": "hollowknight",
+      "difficulty": "hard",
+      "title": "Bats The Collector ou Uumuu.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-hard-06",
+      "gameId": "hollowknight",
+      "difficulty": "hard",
+      "title": "Récupère 2000 Geo.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-hard-07",
+      "gameId": "hollowknight",
+      "difficulty": "hard",
+      "title": "Bats Watcher Knights.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-hard-08",
+      "gameId": "hollowknight",
+      "difficulty": "hard",
+      "title": "Atteins l'œuf noir / Temple of the Black Egg.",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-hard-09",
+      "gameId": "hollowknight",
+      "difficulty": "hard",
+      "title": "Bats The Hollow Knight (fin de base).",
+      "honorSystem": true
+    },
+    {
+      "id": "hollowknight-hard-10",
+      "gameId": "hollowknight",
+      "difficulty": "hard",
+      "title": "Termine le Colosseum niveau 2.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-easy-01",
+      "gameId": "krillion",
+      "difficulty": "easy",
+      "title": "Premier round : Terminer une manche complète de Krillion.io sans aucun timeout.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-easy-02",
+      "gameId": "krillion",
+      "difficulty": "easy",
+      "title": "Réponse rare : Trouver au moins 1 réponse de rang Rare (ou supérieur) au cours d'une partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-easy-03",
+      "gameId": "krillion",
+      "difficulty": "easy",
+      "title": "Zéro déchet : Finir une partie en ayant au maximum 2 réponses rejetées / invalides.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-easy-04",
+      "gameId": "krillion",
+      "difficulty": "easy",
+      "title": "Échauffement multi-thème : Valider 3 réponses correctes d'affilée sans erreur.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-easy-05",
+      "gameId": "krillion",
+      "difficulty": "easy",
+      "title": "Chasseur de multiplicateur : Obtenir une réponse qui rapporte un gros bonus de rareté (au-dessus du rang Common).",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-easy-06",
+      "gameId": "krillion",
+      "difficulty": "easy",
+      "title": "Vitesse éclair : Répondre à au moins 4 questions en moins de 10 secondes chacune sur une même partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-easy-07",
+      "gameId": "krillion",
+      "difficulty": "easy",
+      "title": "Début propre : Réussir les 3 premières questions d'une manche du premier coup.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-easy-08",
+      "gameId": "krillion",
+      "difficulty": "easy",
+      "title": "Survie express : Terminer une partie en restant au-dessus de la moitié du score moyen de ta session.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-easy-09",
+      "gameId": "krillion",
+      "difficulty": "easy",
+      "title": "Curieux : Valider des réponses sur au moins 3 catégories/thèmes différents au cours de la partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-easy-10",
+      "gameId": "krillion",
+      "difficulty": "easy",
+      "title": "Doublé rapide : Terminer 2 parties complètes en moins de 5 minutes au total.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-medium-01",
+      "gameId": "krillion",
+      "difficulty": "medium",
+      "title": "Série de manches : Terminer 4 parties complètes d'affilée sans aucun timeout.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-medium-02",
+      "gameId": "krillion",
+      "difficulty": "medium",
+      "title": "Chasse aux pépites : Placer 3 réponses Rares (ou supérieures) dans une même partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-medium-03",
+      "gameId": "krillion",
+      "difficulty": "medium",
+      "title": "Coup de maître : Obtenir une réponse ultra-rare / jackpot (le palier de rareté le plus haut du jeu) sur n'importe quelle manche.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-medium-04",
+      "gameId": "krillion",
+      "difficulty": "medium",
+      "title": "Précision chirurgicale : Finir une partie avec 0 réponse rejetée et au moins 75 % de bonnes réponses.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-medium-05",
+      "gameId": "krillion",
+      "difficulty": "medium",
+      "title": "Marathon Krillion : Cumuler 5 parties complètes en gardant une moyenne d'au moins 1 réponse rare par partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-medium-06",
+      "gameId": "krillion",
+      "difficulty": "medium",
+      "title": "Combo de rareté : Enchaîner 2 réponses Rares (ou mieux) d'affilée au cours d'une même manche.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-medium-07",
+      "gameId": "krillion",
+      "difficulty": "medium",
+      "title": "Top score de session : Battre ton meilleur score de la session en cours sur une partie complète.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-medium-08",
+      "gameId": "krillion",
+      "difficulty": "medium",
+      "title": "Sans filet : Finir 2 parties d'affilée sans utiliser d'indice ni perdre de temps sur des réponses refusées.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-medium-09",
+      "gameId": "krillion",
+      "difficulty": "medium",
+      "title": "Polyvalent : Valider au moins 1 réponse dans 5 thèmes/catégories différents sur l'ensemble de tes parties.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-medium-10",
+      "gameId": "krillion",
+      "difficulty": "medium",
+      "title": "Régularité : Faire 3 parties consécutives avec au moins 5 réponses acceptées chacune.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-hard-01",
+      "gameId": "krillion",
+      "difficulty": "hard",
+      "title": "Double jackpot : Obtenir 2 réponses ultra-rares / maximales au cours de ta session.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-hard-02",
+      "gameId": "krillion",
+      "difficulty": "hard",
+      "title": "Full Rare : Terminer une partie complète en n'ayant aucune réponse Basic ou Common sur les réponses validées.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-hard-03",
+      "gameId": "krillion",
+      "difficulty": "hard",
+      "title": "Série parfaite : Finir 3 parties d'affilée avec 0 réponse rejetée et aucun timeout.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-hard-04",
+      "gameId": "krillion",
+      "difficulty": "hard",
+      "title": "Chasseur de records : Cumuler 6 parties complètes en battant ton score de départ d'au moins 50 %.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-hard-05",
+      "gameId": "krillion",
+      "difficulty": "hard",
+      "title": "Blitz cérébral : Terminer 2 parties complètes en répondant à chaque question en moins de 8 secondes.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-hard-06",
+      "gameId": "krillion",
+      "difficulty": "hard",
+      "title": "Maître de la rareté : Placer 5 réponses Rares (ou supérieures) dans une seule et même partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-hard-07",
+      "gameId": "krillion",
+      "difficulty": "hard",
+      "title": "Endurance Krillion : Enchaîner 6 parties consécutives sans abandonner ni avoir de timeout.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-hard-08",
+      "gameId": "krillion",
+      "difficulty": "hard",
+      "title": "Sans erreur sur la durée : Réussir 10 réponses acceptées d'affilée (toutes parties confondues) sans rejet.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-hard-09",
+      "gameId": "krillion",
+      "difficulty": "hard",
+      "title": "Grand Chelem : Terminer 4 parties sur des thèmes variés en obtenant au moins 1 réponse Rare+ sur chacune.",
+      "honorSystem": true
+    },
+    {
+      "id": "krillion-hard-10",
+      "gameId": "krillion",
+      "difficulty": "hard",
+      "title": "Roi de Krillion : Faire 1 partie Full Rare (ou avec jackpot) ET enchaîner 3 parties sans aucun timeout.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-easy-01",
+      "gameId": "minecraft",
+      "difficulty": "easy",
+      "title": "Premier abri : Construire un abri fermé avec une porte, un lit et au moins 4 torches.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-easy-02",
+      "gameId": "minecraft",
+      "difficulty": "easy",
+      "title": "Âge de pierre : Fabriquer un set complet d'outils en pierre (pioche, hache, pelle, épée).",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-easy-03",
+      "gameId": "minecraft",
+      "difficulty": "easy",
+      "title": "Fer fondu : Miner et faire fondre 3 lingots de fer dans un four.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-easy-04",
+      "gameId": "minecraft",
+      "difficulty": "easy",
+      "title": "Pêcheur du dimanche : Fabriquer une canne à pêche et pêcher 1 poisson (ou trésor).",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-easy-05",
+      "gameId": "minecraft",
+      "difficulty": "easy",
+      "title": "Éleveur débutant : Apprivoiser ou reproduire 2 animaux (vaches, moutons, cochons ou poulets).",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-easy-06",
+      "gameId": "minecraft",
+      "difficulty": "easy",
+      "title": "Pain frais : Crafter 5 pains.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-easy-07",
+      "gameId": "minecraft",
+      "difficulty": "easy",
+      "title": "Bouclier prêt : Fabriquer un bouclier et bloquer une flèche de squelette avec.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-easy-08",
+      "gameId": "minecraft",
+      "difficulty": "easy",
+      "title": "Explorateur maritime : Fabriquer un bateau et parcourir au moins 100 blocs sur l'eau.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-easy-09",
+      "gameId": "minecraft",
+      "difficulty": "easy",
+      "title": "Premier monstre : Éliminer un Creeper sans qu'il n'explose.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-easy-10",
+      "gameId": "minecraft",
+      "difficulty": "easy",
+      "title": "Fleuriste : Récolter 5 types de fleurs différentes et fabriquer 5 teintures.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-medium-01",
+      "gameId": "minecraft",
+      "difficulty": "medium",
+      "title": "Chercheur de diamants : Miner au moins 1 diamant (en survie, sans commande).",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-medium-02",
+      "gameId": "minecraft",
+      "difficulty": "medium",
+      "title": "Porte des enfers : Entrer dans le Nether.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-medium-03",
+      "gameId": "minecraft",
+      "difficulty": "medium",
+      "title": "Chasseur d'Enderman : Tuer un Enderman et récupérer sa perle de l'Ender.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-medium-04",
+      "gameId": "minecraft",
+      "difficulty": "medium",
+      "title": "Marchandage : Trouver un village et effectuer au moins 2 échanges avec un villageois.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-medium-05",
+      "gameId": "minecraft",
+      "difficulty": "medium",
+      "title": "Alchimiste en herbe : Trouver une forteresse.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-medium-06",
+      "gameId": "minecraft",
+      "difficulty": "medium",
+      "title": "Armure complète : S'équiper d'une armure complète en fer (casque, plastron, jambières, bottes).",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-medium-07",
+      "gameId": "minecraft",
+      "difficulty": "medium",
+      "title": "Enchanteur : Fabriquer une table d'enchantement et enchanter un outil ou une arme.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-medium-08",
+      "gameId": "minecraft",
+      "difficulty": "medium",
+      "title": "Pilleur de trésor : Trouver une épave ou une ruine et ouvrir un coffre au trésor enfoui.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-medium-09",
+      "gameId": "minecraft",
+      "difficulty": "medium",
+      "title": "Saut de l'ange : Réussir un MLG Water Bucket depuis une hauteur d'au moins 25 blocs.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-medium-10",
+      "gameId": "minecraft",
+      "difficulty": "medium",
+      "title": "Garde du corps : Construire un Golem de fer dans un village ou près de ta base.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-hard-01",
+      "gameId": "minecraft",
+      "difficulty": "hard",
+      "title": "Tueur de Ghast : Renvoyer une boule de feu d'un Ghast pour le tuer dans le Nether.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-hard-02",
+      "gameId": "minecraft",
+      "difficulty": "hard",
+      "title": "Assaut de Bastion : Trouver un Bastion dans le Nether et piller au moins 4 coffres en survivant.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-hard-03",
+      "gameId": "minecraft",
+      "difficulty": "hard",
+      "title": "Chasseur de Wither : Obtenir un crâne de Wither Squelette dans une forteresse du Nether.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-hard-04",
+      "gameId": "minecraft",
+      "difficulty": "hard",
+      "title": "Raid victorieux : Déclencher un Raid dans un village et vaincre au moins 3 vagues.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-hard-05",
+      "gameId": "minecraft",
+      "difficulty": "hard",
+      "title": "Équipement en diamant : Crafter une pioche, une épée et un plastron en diamant.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-hard-06",
+      "gameId": "minecraft",
+      "difficulty": "hard",
+      "title": "Maître des potions : Accomplis 10 succès.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-hard-07",
+      "gameId": "minecraft",
+      "difficulty": "hard",
+      "title": "Va dans 5 structures différentes.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-hard-08",
+      "gameId": "minecraft",
+      "difficulty": "hard",
+      "title": "Troc en or : Échanger au moins 10 lingots d'or avec des Piglins.",
+      "honorSystem": true
+    },
+    {
+      "id": "minecraft-hard-09",
+      "gameId": "minecraft",
+      "difficulty": "hard",
+      "title": "Tête brûlée : Traverser un lac de lave sur un Strider avec une canne à pêche au champignon biscornu.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-easy-01",
+      "gameId": "minellion",
+      "difficulty": "easy",
+      "title": "Premier forage : Terminer un Dig complet (7 questions) en mode Today's Dig ou Unlimited sans aucun timeout.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-easy-02",
+      "gameId": "minellion",
+      "difficulty": "easy",
+      "title": "Descente honorable : Atteindre au moins 60 blocs de profondeur sur un seul Dig.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-easy-03",
+      "gameId": "minellion",
+      "difficulty": "easy",
+      "title": "Réponse rare : Trouver au moins 1 réponse Rare (ou supérieure) au cours d'un Dig.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-easy-04",
+      "gameId": "minellion",
+      "difficulty": "easy",
+      "title": "Zéro réponse basique : Faire un Dig complet en évitant d'avoir plus de 2 réponses de rang Basic.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-easy-05",
+      "gameId": "minellion",
+      "difficulty": "easy",
+      "title": "Échauffement Potato Party : Rejoindre une salle publique Potato Party et survivre au moins 3 tours sans exploser.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-easy-06",
+      "gameId": "minellion",
+      "difficulty": "easy",
+      "title": "Vitesse éclair : Répondre à toutes les questions d'un Dig en moins de 10 secondes par question.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-easy-07",
+      "gameId": "minellion",
+      "difficulty": "easy",
+      "title": "Archive express : Terminer un Past Dig au hasard avec au moins 50 blocs de profondeur.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-easy-08",
+      "gameId": "minellion",
+      "difficulty": "easy",
+      "title": "Spécialiste : Répondre correctement aux 7 questions d'un Dig sans jamais se faire rejeter une réponse (7/7 du premier coup).",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-easy-09",
+      "gameId": "minellion",
+      "difficulty": "easy",
+      "title": "Chasseur de profondeur : Faire un Dig où une seule de tes réponses te fait creuser au moins 15 blocs.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-easy-10",
+      "gameId": "minellion",
+      "difficulty": "easy",
+      "title": "Culture rapide : Cumuler 100 blocs de profondeur au total sur 2 Digs (Unlimited ou Past Digs).",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-medium-01",
+      "gameId": "minellion",
+      "difficulty": "medium",
+      "title": "Objectif Bedrock : Atteindre la Bedrock (128 blocs) sur un Dig (Today's Dig, Unlimited ou Past Digs).",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-medium-02",
+      "gameId": "minellion",
+      "difficulty": "medium",
+      "title": "Série de forage : Terminer 4 Digs consécutifs en Unlimited avec au moins 70 blocs de profondeur sur chacun.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-medium-03",
+      "gameId": "minellion",
+      "difficulty": "medium",
+      "title": "Coup de génie : Trouver une réponse One in a Minellion (30 blocs d'un coup) sur n'importe quel Dig.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-medium-04",
+      "gameId": "minellion",
+      "difficulty": "medium",
+      "title": "Podium Potato Party : Atteindre le Top 3 d'une partie publique en mode Potato Party.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-medium-05",
+      "gameId": "minellion",
+      "difficulty": "medium",
+      "title": "Marathon souterrain : Cumuler 400 blocs de profondeur au total sur plusieurs Digs en Unlimited / Past Digs.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-medium-06",
+      "gameId": "minellion",
+      "difficulty": "medium",
+      "title": "Régularité : Enchaîner 3 réponses rares (ou mieux) d'affilée au cours d'un même Dig.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-medium-07",
+      "gameId": "minellion",
+      "difficulty": "medium",
+      "title": "Survie Potato Party : Gagner au moins 1 cœur bonus (via l'XP des réponses rares) dans une partie de Potato Party et tenir 8 tours.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-medium-08",
+      "gameId": "minellion",
+      "difficulty": "medium",
+      "title": "Sans faute profond : Faire un Dig complet à 100+ blocs sans aucune réponse de rang Basic et sans timeout.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-medium-09",
+      "gameId": "minellion",
+      "difficulty": "medium",
+      "title": "Double 100 : Atteindre au moins 100 blocs de profondeur sur 2 Digs différents en Unlimited.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-medium-10",
+      "gameId": "minellion",
+      "difficulty": "medium",
+      "title": "Encyclopédie : Terminer 5 Digs différents (sans aucun timeout) en cumulant au moins 350 blocs.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-hard-01",
+      "gameId": "minellion",
+      "difficulty": "hard",
+      "title": "Double Bedrock : Atteindre la Bedrock (128 blocs) sur 2 Digs différents (Unlimited ou Past Digs).",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-hard-02",
+      "gameId": "minellion",
+      "difficulty": "hard",
+      "title": "Victoire Potato Party : Gagner une partie publique (dernier survivant) en mode Potato Party.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-hard-03",
+      "gameId": "minellion",
+      "difficulty": "hard",
+      "title": "Chasseur de Minellion : Trouver 2 réponses \"One in a Minellion\" (30 blocs) au cours de ta session.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-hard-04",
+      "gameId": "minellion",
+      "difficulty": "hard",
+      "title": "Forage parfait : Atteindre la Bedrock (128 blocs) en répondant à chaque question en moins de 10 secondes.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-hard-05",
+      "gameId": "minellion",
+      "difficulty": "hard",
+      "title": "Expédition abyssale : Cumuler 750 blocs de profondeur au total sur tes Digs en Unlimited / Past Digs.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-hard-06",
+      "gameId": "minellion",
+      "difficulty": "hard",
+      "title": "Série Bedrock Express : Enchaîner 3 Digs d'affilée à 110+ blocs chacun.",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-hard-07",
+      "gameId": "minellion",
+      "difficulty": "hard",
+      "title": "Roi de la Potato Party : Finir dans le Top 2 de deux parties publiques de Potato Party (ou gagner 1 partie sans perdre de cœur).",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-hard-08",
+      "gameId": "minellion",
+      "difficulty": "hard",
+      "title": "Full Rare : Terminer un Dig complet de 7 questions en obtenant uniquement des réponses Rares ou supérieures (0 Basic, 0 Common).",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-hard-09",
+      "gameId": "minellion",
+      "difficulty": "hard",
+      "title": "Bedrock sans erreur : Atteindre la Bedrock (128 blocs) avec 7/7 réponses acceptées du premier coup (zéro réponse rejetée).",
+      "honorSystem": true
+    },
+    {
+      "id": "minellion-hard-10",
+      "gameId": "minellion",
+      "difficulty": "hard",
+      "title": "Grand Maître Minecraft : Réussir 1 Bedrock (128 blocs) en Unlimited ET atteindre le Top 3 en Potato Party.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-easy-01",
+      "gameId": "openfront",
+      "difficulty": "easy",
+      "title": "Première expansion : Atteindre 2 % de contrôle de la carte dans une partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-easy-02",
+      "gameId": "openfront",
+      "difficulty": "easy",
+      "title": "Bâtisseur : Construire au moins 1 Ville et 1 Port.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-easy-03",
+      "gameId": "openfront",
+      "difficulty": "easy",
+      "title": "Diplomate : Former une alliance officielle avec un autre joueur.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-easy-04",
+      "gameId": "openfront",
+      "difficulty": "easy",
+      "title": "Force de frappe : Atteindre 50 000 troupes en réserve.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-easy-05",
+      "gameId": "openfront",
+      "difficulty": "easy",
+      "title": "Première conquête : Éliminer complètement 1 bot ou 1 joueur voisin.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-easy-06",
+      "gameId": "openfront",
+      "difficulty": "easy",
+      "title": "Commerce maritime : Générer des revenus grâce à des bateaux de commerce depuis ton port.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-easy-07",
+      "gameId": "openfront",
+      "difficulty": "easy",
+      "title": "Défenseur : Construire un Poste de Défense (Defense Post) sur ta frontière.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-easy-08",
+      "gameId": "openfront",
+      "difficulty": "easy",
+      "title": "Survie 3 minutes : Survivre au moins 3 minutes en partie multijoueur.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-easy-09",
+      "gameId": "openfront",
+      "difficulty": "easy",
+      "title": "Top 15 : Entrer dans le Top 15 du classement d'une partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-easy-10",
+      "gameId": "openfront",
+      "difficulty": "easy",
+      "title": "Débarquement : Lancer une invasion navale réussie sur une côte ennemie ou neutre.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-medium-01",
+      "gameId": "openfront",
+      "difficulty": "medium",
+      "title": "Puissance régionale : Atteindre 10 % de contrôle de la carte.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-medium-02",
+      "gameId": "openfront",
+      "difficulty": "medium",
+      "title": "Top 5 : Atteindre le Top 5 du classement en partie multijoueur.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-medium-03",
+      "gameId": "openfront",
+      "difficulty": "medium",
+      "title": "Puissance nucléaire : Construire un Silo à missiles et lancer une Bombe Atomique sur un ennemi.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-medium-04",
+      "gameId": "openfront",
+      "difficulty": "medium",
+      "title": "Armée massive : Atteindre 250 000 troupes simultanément.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-medium-05",
+      "gameId": "openfront",
+      "difficulty": "medium",
+      "title": "Conquérant : Éliminer 3 joueurs/bots au cours de la même partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-medium-06",
+      "gameId": "openfront",
+      "difficulty": "medium",
+      "title": "Métropole : Posséder au moins 4 Villes et 2 Ports simultanément.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-medium-07",
+      "gameId": "openfront",
+      "difficulty": "medium",
+      "title": "Roi de l'or : Accumuler 500 000 d'or en banque.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-medium-08",
+      "gameId": "openfront",
+      "difficulty": "medium",
+      "title": "Bouclier SAM : Construire un lanceur SAM et intercepter un missile ennemi (ou en placer 2).",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-medium-09",
+      "gameId": "openfront",
+      "difficulty": "medium",
+      "title": "Trahison payante : Survivre à une guerre sur 2 fronts pendant 1 minute et gagner du territoire.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-medium-10",
+      "gameId": "openfront",
+      "difficulty": "medium",
+      "title": "Amiral : Construire un Navire de guerre (Warship) et couler un navire ennemi ou sécuriser une mer.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-hard-01",
+      "gameId": "openfront",
+      "difficulty": "hard",
+      "title": "Superpuissance : Atteindre 25 % de contrôle de la carte en partie multijoueur.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-hard-02",
+      "gameId": "openfront",
+      "difficulty": "hard",
+      "title": "Bombe H : Lancer une Bombe à Hydrogène (Hydrogen Bomb) sur un adversaire.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-hard-03",
+      "gameId": "openfront",
+      "difficulty": "hard",
+      "title": "Top 2 : Atteindre le Top 2 d'une partie multijoueur.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-hard-04",
+      "gameId": "openfront",
+      "difficulty": "hard",
+      "title": "Victoire totale : Remporter une partie complète (atteindre 80 %+ ou victoire d'équipe).",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-hard-05",
+      "gameId": "openfront",
+      "difficulty": "hard",
+      "title": "Armée colossale : Atteindre 1 000 000 de troupes.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-hard-06",
+      "gameId": "openfront",
+      "difficulty": "hard",
+      "title": "MIRV : Débloquer et lancer un missile MIRV (ou 3 Bombes Atomiques dans la même partie).",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-hard-07",
+      "gameId": "openfront",
+      "difficulty": "hard",
+      "title": "Empereur maritime : Contrôler entièrement une île/continent et réussir 2 débarquements majeurs.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-hard-08",
+      "gameId": "openfront",
+      "difficulty": "hard",
+      "title": "Résistance héroïque : Passer sous les 2 % de territoire après une attaque puis remonter dans le Top 5.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-hard-09",
+      "gameId": "openfront",
+      "difficulty": "hard",
+      "title": "Empire industriel : Posséder 10 bâtiments (Villes/Ports/Silos) en même temps.",
+      "honorSystem": true
+    },
+    {
+      "id": "openfront-hard-10",
+      "gameId": "openfront",
+      "difficulty": "hard",
+      "title": "Nettoyage express : Éliminer 5 joueurs/bots dans la même partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-easy-01",
+      "gameId": "openguessr",
+      "difficulty": "easy",
+      "title": "Bon continent : Trouver le bon continent sur 3 manches d'affilée.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-easy-02",
+      "gameId": "openguessr",
+      "difficulty": "easy",
+      "title": "Bon pays : Trouver exactement le bon pays sur 1 manche.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-easy-03",
+      "gameId": "openguessr",
+      "difficulty": "easy",
+      "title": "Score 10 000 : Atteindre un total de 10 000 points sur une partie de 5 manches.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-easy-04",
+      "gameId": "openguessr",
+      "difficulty": "easy",
+      "title": "Précision 500 km : Placer son point à moins de 500 km de la cible sur une manche.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-easy-05",
+      "gameId": "openguessr",
+      "difficulty": "easy",
+      "title": "Sans bouger (1 manche) : Faire au moins 2 500 points sur une manche sans déplacer la caméra (No Move).",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-easy-06",
+      "gameId": "openguessr",
+      "difficulty": "easy",
+      "title": "Chasseur de panneaux : Trouver le bon pays sur une manche en lisant un panneau ou une langue.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-easy-07",
+      "gameId": "openguessr",
+      "difficulty": "easy",
+      "title": "Série de 2 pays : Trouver le bon pays 2 fois dans une même partie de 5 manches.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-easy-08",
+      "gameId": "openguessr",
+      "difficulty": "easy",
+      "title": "Coup de 3 500 : Obtenir au moins 3 500 points sur une seule manche.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-easy-09",
+      "gameId": "openguessr",
+      "difficulty": "easy",
+      "title": "Europe trouvée : Identifier correctement un pays européen sur une manche.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-easy-10",
+      "gameId": "openguessr",
+      "difficulty": "easy",
+      "title": "Vite fait : Faire un guess en moins de 10 secondes et obtenir au moins 2 000 points.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-medium-01",
+      "gameId": "openguessr",
+      "difficulty": "medium",
+      "title": "Score 15 000 : Atteindre au moins 15 000 points sur une partie complète de 5 manches.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-medium-02",
+      "gameId": "openguessr",
+      "difficulty": "medium",
+      "title": "Précision 100 km : Placer son point à moins de 100 km de la cible sur une manche.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-medium-03",
+      "gameId": "openguessr",
+      "difficulty": "medium",
+      "title": "Série de 3 pays : Trouver le bon pays sur 3 manches consécutives.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-medium-04",
+      "gameId": "openguessr",
+      "difficulty": "medium",
+      "title": "Score 4 500+ : Obtenir au moins 4 500 points sur une seule manche.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-medium-05",
+      "gameId": "openguessr",
+      "difficulty": "medium",
+      "title": "Mode No Move : Faire au moins 12 000 points sur 5 manches sans jamais se déplacer.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-medium-06",
+      "gameId": "openguessr",
+      "difficulty": "medium",
+      "title": "Asie ou Amérique du Sud : Trouver le bon pays sur une manche située en Asie ou en Amérique du Sud.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-medium-07",
+      "gameId": "openguessr",
+      "difficulty": "medium",
+      "title": "Sprint 15s : Terminer une manche en moins de 15 secondes avec plus de 3 500 points.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-medium-08",
+      "gameId": "openguessr",
+      "difficulty": "medium",
+      "title": "Zéro erreur continent : Avoir le bon continent sur les 5 manches d'une partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-medium-09",
+      "gameId": "openguessr",
+      "difficulty": "medium",
+      "title": "Ville trouvée : Trouver la bonne ville (ou à moins de 30 km) sur une manche.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-medium-10",
+      "gameId": "openguessr",
+      "difficulty": "medium",
+      "title": "Streak x4 : Réussir un Country Streak de 4 pays d'affilée.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-hard-01",
+      "gameId": "openguessr",
+      "difficulty": "hard",
+      "title": "Score 20 000+ : Atteindre au moins 20 000 points sur une partie de 5 manches.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-hard-02",
+      "gameId": "openguessr",
+      "difficulty": "hard",
+      "title": "Sniper 10 km : Placer son point à moins de 10 km de la cible (ou 4 950+ points).",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-hard-03",
+      "gameId": "openguessr",
+      "difficulty": "hard",
+      "title": "Sans faute pays : Trouver le bon pays sur les 5 manches d'une même partie (5/5).",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-hard-04",
+      "gameId": "openguessr",
+      "difficulty": "hard",
+      "title": "NMPZ : Obtenir 3 500+ points sur une manche sans bouger, sans tourner ni zoomer.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-hard-05",
+      "gameId": "openguessr",
+      "difficulty": "hard",
+      "title": "Streak x7 : Réussir un Country Streak de 7 pays d'affilée.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-hard-06",
+      "gameId": "openguessr",
+      "difficulty": "hard",
+      "title": "Score 4 990+ : Obtenir quasiment le score parfait (4 990+ points) sur une manche.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-hard-07",
+      "gameId": "openguessr",
+      "difficulty": "hard",
+      "title": "Speedrun 15k : Faire 15 000 points sur 5 manches en mettant moins de 15 secondes par manche.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-hard-08",
+      "gameId": "openguessr",
+      "difficulty": "hard",
+      "title": "No Move 17k : Atteindre 17 000 points sur 5 manches sans jamais se déplacer.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-hard-09",
+      "gameId": "openguessr",
+      "difficulty": "hard",
+      "title": "Double Sniper : Faire 2 manches à moins de 50 km dans la même partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "openguessr-hard-10",
+      "gameId": "openguessr",
+      "difficulty": "hard",
+      "title": "Expert mondial : Trouver le bon pays sur 3 continents différents dans la même partie avec 18 000+ points.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-easy-01",
+      "gameId": "plagueinc",
+      "difficulty": "easy",
+      "title": "Patient Zéro : Infecter 100 % de ton pays de départ.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-easy-02",
+      "gameId": "plagueinc",
+      "difficulty": "easy",
+      "title": "Expansion rapide : Infecter au moins 10 pays différents avant que le remède n'atteigne 10 %.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-easy-03",
+      "gameId": "plagueinc",
+      "difficulty": "easy",
+      "title": "Chasseur de bulles : Éclater 10 bulles d'ADN (rouges ou orange) en une partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-easy-04",
+      "gameId": "plagueinc",
+      "difficulty": "easy",
+      "title": "Furtivité initiale : Infecter 1 million de personnes sans avoir acheté aucun symptôme.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-easy-05",
+      "gameId": "plagueinc",
+      "difficulty": "easy",
+      "title": "Mutation surprise : Laisser la maladie muter un symptôme gratuitement et le garder.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-easy-06",
+      "gameId": "plagueinc",
+      "difficulty": "easy",
+      "title": "Traversée des mers : Infecter un pays insulaire (Royaume-Uni, Japon, Australie ou Indonésie).",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-easy-07",
+      "gameId": "plagueinc",
+      "difficulty": "easy",
+      "title": "Épidémie continentale : Infecter tous les pays d'au moins un continent entier.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-easy-08",
+      "gameId": "plagueinc",
+      "difficulty": "easy",
+      "title": "Gros budget ADN : Accumuler 20 points d'ADN en réserve simultanément.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-easy-09",
+      "gameId": "plagueinc",
+      "difficulty": "easy",
+      "title": "Résistance climatique : Acheter Résistance au Froid 1 et Résistance à la Chaleur 1.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-medium-01",
+      "gameId": "plagueinc",
+      "difficulty": "medium",
+      "title": "Conquête du Groenland : Infecter le Groenland (en démarrant ailleurs qu'au Groenland).",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-medium-02",
+      "gameId": "plagueinc",
+      "difficulty": "medium",
+      "title": "Madagascar sous contrôle : Infecter Madagascar avant que son port ne ferme.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-medium-03",
+      "gameId": "plagueinc",
+      "difficulty": "medium",
+      "title": "Pandémie mondiale : Infecter au moins 50 % de la population mondiale.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-medium-04",
+      "gameId": "plagueinc",
+      "difficulty": "medium",
+      "title": "Victoire Bactérie : Gagner une partie en mode Facile avec la Bactérie.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-medium-05",
+      "gameId": "plagueinc",
+      "difficulty": "medium",
+      "title": "Zéro mort, 100% infecté : Infecter toute la planète (au moins 90 %) avec 0 mort.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-medium-06",
+      "gameId": "plagueinc",
+      "difficulty": "medium",
+      "title": "Départ glacial : Démarrer en Islande ou au Groenland et infecter au moins 25 pays.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-medium-07",
+      "gameId": "plagueinc",
+      "difficulty": "medium",
+      "title": "Virus instable : Infecter 30 pays avec le Virus sans jamais rétrograder de mutation.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-hard-01",
+      "gameId": "plagueinc",
+      "difficulty": "hard",
+      "title": "Extinction Normale : Gagner une partie complète en mode Normal (Bactérie, Virus ou Champignon).",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-hard-02",
+      "gameId": "plagueinc",
+      "difficulty": "hard",
+      "title": "Mode Brutal : Infecter 100 % de la population mondiale en mode Brutal.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-hard-03",
+      "gameId": "plagueinc",
+      "difficulty": "hard",
+      "title": "Course contre la montre : Gagner une partie en moins de 450 jours in-game.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-hard-04",
+      "gameId": "plagueinc",
+      "difficulty": "hard",
+      "title": "Remède bloqué : Gagner une partie en gardant le remède en dessous de 50 %.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-hard-05",
+      "gameId": "plagueinc",
+      "difficulty": "hard",
+      "title": "Départ impossible : Démarrer à Madagascar et infecter le Groenland et l'Islande.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-hard-06",
+      "gameId": "plagueinc",
+      "difficulty": "hard",
+      "title": "Létalité précoce : Acheter un symptôme létal avant le jour 100 et infecter quand même 40 pays.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-hard-07",
+      "gameId": "plagueinc",
+      "difficulty": "hard",
+      "title": "Sans transmission Air/Eau : Infecter 20 pays sans acheter aucune transmission Air ni Eau.",
+      "honorSystem": true
+    },
+    {
+      "id": "plagueinc-hard-08",
+      "gameId": "plagueinc",
+      "difficulty": "hard",
+      "title": "Victoire Brutale : Remporter une partie complète en mode Brutal.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-easy-01",
+      "gameId": "portal1",
+      "difficulty": "easy",
+      "title": "Premiers pas : Terminer les salles de test 00, 01 et 02.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-easy-02",
+      "gameId": "portal1",
+      "difficulty": "easy",
+      "title": "Double portail : Terminer la salle de test 04 en moins de 1 minute.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-easy-03",
+      "gameId": "portal1",
+      "difficulty": "easy",
+      "title": "Bain de boules : Activer un récepteur de boule d'énergie dans n'importe quelle salle.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-easy-04",
+      "gameId": "portal1",
+      "difficulty": "easy",
+      "title": "Caméra cassée : Détacher 3 caméras de surveillance des murs avec des portails.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-easy-05",
+      "gameId": "portal1",
+      "difficulty": "easy",
+      "title": "Vitesse éclair : Finir la salle 06 ou 07 en moins de 45 secondes.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-easy-06",
+      "gameId": "portal1",
+      "difficulty": "easy",
+      "title": "Portail minimal : Finir la salle 05 en utilisant 4 tirs de portail maximum.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-easy-07",
+      "gameId": "portal1",
+      "difficulty": "easy",
+      "title": "Échauffement : Terminer n'importe quelles 2 salles de test consécutives.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-medium-01",
+      "gameId": "portal1",
+      "difficulty": "medium",
+      "title": "Adieu petit cube : Terminer la salle 17 (le Cube de Voyage) en entier.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-medium-02",
+      "gameId": "portal1",
+      "difficulty": "medium",
+      "title": "Nettoyage de tourelles : Renverser 5 tourelles dans la salle 16 sans mourir.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-medium-03",
+      "gameId": "portal1",
+      "difficulty": "medium",
+      "title": "Triplé de salles : Terminer 3 salles de test consécutives entre la salle 10 et la salle 18.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-medium-04",
+      "gameId": "portal1",
+      "difficulty": "medium",
+      "title": "Sans bouger la caméra : Réussir la salle 08 en tirant un maximum de 6 portails.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-medium-05",
+      "gameId": "portal1",
+      "difficulty": "medium",
+      "title": "Acrobate : Terminer la salle 15 sans tomber dans l'eau toxique.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-medium-06",
+      "gameId": "portal1",
+      "difficulty": "medium",
+      "title": "Sprint de test : Terminer la salle 13 en moins de 1 minute 15.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-medium-07",
+      "gameId": "portal1",
+      "difficulty": "medium",
+      "title": "Sniper à portails : Éliminer une tourelle en faisant tomber un cube ou une autre tourelle dessus.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-medium-08",
+      "gameId": "portal1",
+      "difficulty": "medium",
+      "title": "Évasion express : Terminer la salle 18 (l'ascenseur et les tourelles) sans mourir.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-medium-09",
+      "gameId": "portal1",
+      "difficulty": "medium",
+      "title": "Collectionneur de caméras : Détruire 6 caméras de surveillance au cours d'une même session.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-hard-01",
+      "gameId": "portal1",
+      "difficulty": "hard",
+      "title": "Fuite de la fournaise : Survivre à la salle 19 et s'échapper dans les coulisses d'Aperture sans mourir.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-hard-02",
+      "gameId": "portal1",
+      "difficulty": "hard",
+      "title": "Chute de GLaDOS : Vaincre GLaDOS dans le combat final (tous les noyaux incinérés).",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-hard-03",
+      "gameId": "portal1",
+      "difficulty": "hard",
+      "title": "Speedrun express : Terminer 4 salles avancées (14 à 18) à la suite sans une seule mort.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-hard-04",
+      "gameId": "portal1",
+      "difficulty": "hard",
+      "title": "Défi avancé : Terminer une salle en mode 'Salle Avancée' (Advanced Chamber).",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-hard-05",
+      "gameId": "portal1",
+      "difficulty": "hard",
+      "title": "Médaille de bronze+ : Obtenir au moins une médaille (Bronze, Argent ou Or) dans un Défi (Temps, Portails ou Pas).",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-hard-06",
+      "gameId": "portal1",
+      "difficulty": "hard",
+      "title": "Minimaliste extrême : Terminer la salle 18 avec moins de 12 portails tirés.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-hard-07",
+      "gameId": "portal1",
+      "difficulty": "hard",
+      "title": "Tourelles pacifiste : Terminer la salle 16 sans détruire ni renverser une seule tourelle.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-hard-08",
+      "gameId": "portal1",
+      "difficulty": "hard",
+      "title": "Parcours de l'enfer : Traverser toute la section des coulisses (après la salle 19 jusqu'à GLaDOS) sans mourir.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-hard-09",
+      "gameId": "portal1",
+      "difficulty": "hard",
+      "title": "Maître de l'élan : Terminer la salle 15 en moins de 1 minute 30.",
+      "honorSystem": true
+    },
+    {
+      "id": "portal1-hard-10",
+      "gameId": "portal1",
+      "difficulty": "hard",
+      "title": "Sans filet : Terminer les salles 17, 18 et 19 à la suite sans mourir une seule fois.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-easy-01",
+      "gameId": "snake",
+      "difficulty": "easy",
+      "title": "Petit creux : Atteindre un score de 15 pommes en mode Classique.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-easy-02",
+      "gameId": "snake",
+      "difficulty": "easy",
+      "title": "Vitesse lente : Atteindre 20 pommes en mode Tortue (lent).",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-easy-03",
+      "gameId": "snake",
+      "difficulty": "easy",
+      "title": "Gourmandise : Manger 25 pommes en mode Multi-pommes (3 ou 5 pommes).",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-easy-04",
+      "gameId": "snake",
+      "difficulty": "easy",
+      "title": "Mode Portail : Atteindre un score de 15 pommes en mode Portail.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-easy-05",
+      "gameId": "snake",
+      "difficulty": "easy",
+      "title": "Mode Sans Mur : Atteindre un score de 20 pommes en mode Sans Mur (Peaceful/Pass-through).",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-easy-06",
+      "gameId": "snake",
+      "difficulty": "easy",
+      "title": "Grande carte : Atteindre un score de 20 pommes sur la grande carte.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-easy-07",
+      "gameId": "snake",
+      "difficulty": "easy",
+      "title": "Petite carte : Atteindre un score de 10 pommes sur la petite carte.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-easy-08",
+      "gameId": "snake",
+      "difficulty": "easy",
+      "title": "Mode Clé : Ouvrir 5 coffres (score 5) en mode Clé.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-easy-09",
+      "gameId": "snake",
+      "difficulty": "easy",
+      "title": "Survie 45s : Survivre 2 minutes en mode Classique tout en mangeant au moins 10 pommes.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-easy-10",
+      "gameId": "snake",
+      "difficulty": "easy",
+      "title": "Mode Fromage : Atteindre un score de 15 en mode Fromage.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-medium-01",
+      "gameId": "snake",
+      "difficulty": "medium",
+      "title": "Bon appétit : Atteindre un score de 35 pommes en mode Classique.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-medium-02",
+      "gameId": "snake",
+      "difficulty": "medium",
+      "title": "Vitesse rapide : Atteindre un score de 20 pommes en mode Rapide (Guépard).",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-medium-03",
+      "gameId": "snake",
+      "difficulty": "medium",
+      "title": "Mode Mur : Atteindre un score de 20 pommes en mode Murs (qui apparaissent).",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-medium-04",
+      "gameId": "snake",
+      "difficulty": "medium",
+      "title": "Mode Jumeaux : Atteindre un score de 20 pommes en mode Twin (changement de tête/queue).",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-medium-05",
+      "gameId": "snake",
+      "difficulty": "medium",
+      "title": "Petite carte serrée : Atteindre un score de 20 pommes sur la petite carte en vitesse normale.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-medium-06",
+      "gameId": "snake",
+      "difficulty": "medium",
+      "title": "Mode Blender : Atteindre un score de 15 pommes en mode Blender (multi-modes).",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-medium-07",
+      "gameId": "snake",
+      "difficulty": "medium",
+      "title": "Mode Yin-Yang : Atteindre un score de 15 pommes en mode Yin-Yang.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-medium-08",
+      "gameId": "snake",
+      "difficulty": "medium",
+      "title": "Vitesse + Multi : Atteindre 35 pommes en vitesse Rapide avec 5 pommes à l'écran.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-medium-09",
+      "gameId": "snake",
+      "difficulty": "medium",
+      "title": "Mode Poison : Atteindre un score de 20 pommes en mode Poison.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-medium-10",
+      "gameId": "snake",
+      "difficulty": "medium",
+      "title": "Sprint 25 : Manger 25 pommes en mode Classique en moins de 1 minute.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-hard-01",
+      "gameId": "snake",
+      "difficulty": "hard",
+      "title": "Serpent géant : Atteindre un score de 60 pommes en mode Classique.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-hard-02",
+      "gameId": "snake",
+      "difficulty": "hard",
+      "title": "Éclair rapide : Atteindre un score de 40 pommes en mode Rapide (Guépard).",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-hard-03",
+      "gameId": "snake",
+      "difficulty": "hard",
+      "title": "Claustrophobie : Atteindre un score de 35 pommes sur la petite carte.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-hard-04",
+      "gameId": "snake",
+      "difficulty": "hard",
+      "title": "Maître des murs : Atteindre un score de 35 pommes en mode Murs.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-hard-05",
+      "gameId": "snake",
+      "difficulty": "hard",
+      "title": "Chaos Blender : Atteindre un score de 30 pommes en mode Blender.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-hard-06",
+      "gameId": "snake",
+      "difficulty": "hard",
+      "title": "Jumeaux rapides : Atteindre un score de 25 pommes en mode Twin + vitesse Rapide.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-hard-07",
+      "gameId": "snake",
+      "difficulty": "hard",
+      "title": "Portail fou : Atteindre un score de 35 pommes en mode Portail + vitesse Rapide.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-hard-08",
+      "gameId": "snake",
+      "difficulty": "hard",
+      "title": "Mode Clé Expert : Atteindre un score de 25 en mode Clé.",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-hard-09",
+      "gameId": "snake",
+      "difficulty": "hard",
+      "title": "Serpent infini : Atteindre un score de 80 pommes en mode 5 pommes (vitesse normale ou rapide).",
+      "honorSystem": true
+    },
+    {
+      "id": "snake-hard-10",
+      "gameId": "snake",
+      "difficulty": "hard",
+      "title": "Sans erreur : Faire 2 parties de suite à plus de 30 pommes en mode Classique.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-easy-01",
+      "gameId": "stardew",
+      "difficulty": "easy",
+      "title": "Premier salaire : Gagner au moins 500 po (pièces d'or) en une seule journée.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-easy-02",
+      "gameId": "stardew",
+      "difficulty": "easy",
+      "title": "Pêcheur de rivière : Attraper 3 poissons différents dans la même journée.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-easy-03",
+      "gameId": "stardew",
+      "difficulty": "easy",
+      "title": "Bûcheron : Récolter 100 morceaux de bois en une journée.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-easy-04",
+      "gameId": "stardew",
+      "difficulty": "easy",
+      "title": "Cueilleur : Ramasser 5 objets de cueillette sauvage (foraging) différents.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-easy-05",
+      "gameId": "stardew",
+      "difficulty": "easy",
+      "title": "Premier étage : Descendre de 5 étages dans les Mines.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-easy-06",
+      "gameId": "stardew",
+      "difficulty": "easy",
+      "title": "Cuisinier ou Artisan : Fabriquer 3 objets différents depuis le menu d'artisanat.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-easy-07",
+      "gameId": "stardew",
+      "difficulty": "easy",
+      "title": "Fermier actif : Planter et arroser au moins 15 graines.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-easy-08",
+      "gameId": "stardew",
+      "difficulty": "easy",
+      "title": "Nettoyage de ferme : Casser 20 pierres et couper 20 mauvaises herbes.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-medium-01",
+      "gameId": "stardew",
+      "difficulty": "medium",
+      "title": "Pêche parfaite : Réussir 2 captures 'Parfaites' à la pêche.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-medium-02",
+      "gameId": "stardew",
+      "difficulty": "medium",
+      "title": "Descente minière : Descendre de 10 étages dans les Mines en une seule journée sans ascenseur.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-medium-03",
+      "gameId": "stardew",
+      "difficulty": "medium",
+      "title": "Belle journée : Gagner au moins 2 500 po en une journée.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-medium-04",
+      "gameId": "stardew",
+      "difficulty": "medium",
+      "title": "Chasseur de géodes : Trouver 3 géodes et les faire ouvrir chez Clint.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-medium-05",
+      "gameId": "stardew",
+      "difficulty": "medium",
+      "title": "Panneau d'affichage : Accomplir une quête du tableau devant le magasin de Pierre.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-medium-06",
+      "gameId": "stardew",
+      "difficulty": "medium",
+      "title": "Trésor pêché : Récupérer un coffre au trésor pendant la pêche (et attraper le poisson).",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-medium-07",
+      "gameId": "stardew",
+      "difficulty": "medium",
+      "title": "Collectionneur du musée : Donner un nouvel artéfact ou minéral au Musée de Gunther.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-medium-08",
+      "gameId": "stardew",
+      "difficulty": "medium",
+      "title": "Vétéran des mines : Éliminer 10 monstres dans les Mines en une seule journée.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-hard-01",
+      "gameId": "stardew",
+      "difficulty": "hard",
+      "title": "Pêcheur d'élite : Attraper un poisson difficile (Super Concombre, Esturgeon, Poisson-chat ou Poisson-lave).",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-hard-02",
+      "gameId": "stardew",
+      "difficulty": "hard",
+      "title": "Marathon de pêche : Attraper 10 poissons en une seule journée avec au moins 3 'Parfaits'.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-hard-03",
+      "gameId": "stardew",
+      "difficulty": "hard",
+      "title": "Maître mineur : Miner au moins 15 minerais d'or ou 5 minerais d'iridium en une journée.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-hard-04",
+      "gameId": "stardew",
+      "difficulty": "hard",
+      "title": "Sans égratignure : Descendre 10 étages dans les Mines sans manger de nourriture ni perdre plus de 25 % de vie.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-hard-05",
+      "gameId": "stardew",
+      "difficulty": "hard",
+      "title": "Chef étoilé : Cuisiner 3 plats différents en une journée.",
+      "honorSystem": true
+    },
+    {
+      "id": "stardew-hard-06",
+      "gameId": "stardew",
+      "difficulty": "hard",
+      "title": "Sprint de l'aube à minuit : Compléter une quête spéciale (ou 2 quêtes classiques).",
+      "honorSystem": true
+    },
+    {
+      "id": "tetris-easy-01",
+      "gameId": "tetris",
+      "difficulty": "easy",
+      "title": "Premier Tetris : Réaliser un 'Tetris' (effacer 4 lignes d'un coup avec la barre I).",
+      "honorSystem": true
+    },
+    {
+      "id": "tetris-easy-02",
+      "gameId": "tetris",
+      "difficulty": "easy",
+      "title": "Nettoyage : Effacer 20 lignes dans n'importe quel mode (40L, Blitz ou Zen).",
+      "honorSystem": true
+    },
+    {
+      "id": "tetris-easy-03",
+      "gameId": "tetris",
+      "difficulty": "easy",
+      "title": "Combo x3 : Réaliser un combo de 3 effacements de lignes consécutifs.",
+      "honorSystem": true
+    },
+    {
+      "id": "tetris-easy-04",
+      "gameId": "tetris",
+      "difficulty": "easy",
+      "title": "Score Blitz 15k : Atteindre 15 000 points en mode Blitz.",
+      "honorSystem": true
+    },
+    {
+      "id": "tetris-easy-05",
+      "gameId": "tetris",
+      "difficulty": "easy",
+      "title": "Sans Hold : Effacer 15 lignes en 40L ou Zen sans jamais utiliser la touche Hold (Réserve).",
+      "honorSystem": true
+    },
+    {
+      "id": "tetris-easy-06",
+      "gameId": "tetris",
+      "difficulty": "easy",
+      "title": "Hard Drop : Effacer 10 lignes en utilisant uniquement le Hard Drop (chute instantanée).",
+      "honorSystem": true
+    },
+    {
+      "id": "tetris-easy-07",
+      "gameId": "tetris",
+      "difficulty": "easy",
+      "title": "Double Tetris : Faire 2 Tetris (4 lignes) dans la même partie.",
+      "honorSystem": true
+    },
+    {
+      "id": "tetris-easy-08",
+      "gameId": "tetris",
+      "difficulty": "easy",
+      "title": "Finir 40L : Terminer un mode 40 Lines (peu importe le temps).",
+      "honorSystem": true
+    },
+    {
+      "id": "tetris-easy-09",
+      "gameId": "tetris",
+      "difficulty": "easy",
+      "title": "Niveau 5 : Atteindre le niveau 5 en mode Blitz ou Zen.",
+      "honorSystem": true
+    },
+    {
+      "id": "tetris-easy-10",
+      "gameId": "tetris",
+      "difficulty": "easy",
+      "title": "Double Combo : Faire un effacement Double (2 lignes) suivi immédiatement d'un autre effacement.",
+      "honorSystem": true
+    },
+    {
+      "id": "undertale-easy-01",
+      "gameId": "undertale",
+      "difficulty": "easy",
+      "title": "Pacifiste débutant : Épargner 3 monstres consécutifs sans jamais attaquer.",
+      "honorSystem": true
+    },
+    {
+      "id": "undertale-easy-02",
+      "gameId": "undertale",
+      "difficulty": "easy",
+      "title": "Sortie des Ruines : Traverser les énigmes des Ruines jusqu'à la maison de Toriel.",
+      "honorSystem": true
+    },
+    {
+      "id": "undertale-easy-03",
+      "gameId": "undertale",
+      "difficulty": "easy",
+      "title": "Esquive propre : Terminer un combat aléatoire sans perdre un seul PV.",
+      "honorSystem": true
+    },
+    {
+      "id": "undertale-easy-04",
+      "gameId": "undertale",
+      "difficulty": "easy",
+      "title": "Coup critique : Réussir 2 frappes parfaitement centrées (critiques) en combat.",
+      "honorSystem": true
+    },
+    {
+      "id": "undertale-easy-05",
+      "gameId": "undertale",
+      "difficulty": "easy",
+      "title": "Bon voisin : Sauvegarder à 3 points de sauvegarde (étoiles jaunes) différents.",
+      "honorSystem": true
+    },
+    {
+      "id": "undertale-easy-06",
+      "gameId": "undertale",
+      "difficulty": "easy",
+      "title": "Blagueur : Utiliser 3 actions différentes dans le menu ACT lors d'un même combat.",
+      "honorSystem": true
+    },
+    {
+      "id": "undertale-medium-01",
+      "gameId": "undertale",
+      "difficulty": "medium",
+      "title": "Bataille de cœurs : Vaincre ou épargner Toriel.",
+      "honorSystem": true
+    },
+    {
+      "id": "undertale-medium-02",
+      "gameId": "undertale",
+      "difficulty": "medium",
+      "title": "Riche en G : Accumuler 500 G (pièces d'or) dans ton inventaire.",
+      "honorSystem": true
+    },
+    {
+      "id": "undertale-medium-03",
+      "gameId": "undertale",
+      "difficulty": "medium",
+      "title": "Sans objet de soin : Terminer un combat de boss (Papyrus, Muffet ou Mettaton) ou 3 combats classiques sans manger aucun objet.",
+      "honorSystem": true
+    },
+    {
+      "id": "undertale-hard-01",
+      "gameId": "undertale",
+      "difficulty": "hard",
+      "title": "Boss No-Hit : Terminer le combat contre Papyrus, Muffet ou Mettaton EX ou contre 3 mobs de suite sans perdre 1 seul PV.",
+      "honorSystem": true
+    }
+  ]
+}

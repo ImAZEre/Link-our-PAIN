@@ -1,0 +1,134 @@
+:root {
+  --bg: #07080d;
+  --panel: #10131c;
+  --line: rgba(255,255,255,0.08);
+  --text: #f3f6ff;
+  --muted: #9aa3b8;
+  --easy: #39ffb6;
+  --medium: #ffb020;
+  --hard: #ff3b5c;
+  --accent: #6d7cff;
+  --danger: #ff3b5c;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: var(--bg); color: var(--text); font-family: "Segoe UI", "Trebuchet MS", sans-serif; }
+button, input { font: inherit; }
+input[type="checkbox"] { accent-color: #39ffb6; width: 18px; height: 18px; }
+.bg-grid {
+  position: fixed; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(circle at 20% 0%, rgba(109,124,255,0.18), transparent 30%),
+    radial-gradient(circle at 80% 10%, rgba(57,255,182,0.12), transparent 28%),
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: auto, auto, 42px 42px, 42px 42px;
+}
+
+.topbar, main { position: relative; z-index: 1; }
+.topbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 18px 28px; border-bottom: 1px solid var(--line);
+}
+.logo { display: flex; gap: 12px; align-items: center; }
+.logo-mark {
+  width: 42px; height: 42px; display: grid; place-items: center;
+  border-radius: 12px; background: linear-gradient(135deg, #6d7cff, #39ffb6); color: #071018; font-size: 22px;
+}
+.logo small, .eyebrow, .muted { color: var(--muted); }
+.logo strong { display: block; letter-spacing: 0.08em; }
+.top-actions, .row { display: flex; gap: 10px; align-items: center; }
+.wrap { flex-wrap: wrap; }
+
+main { padding: 28px; }
+.screen.hidden, .hidden { display: none !important; }
+.hero { max-width: 760px; margin-bottom: 24px; }
+.hero h1, .lobby-head h1 { font-size: 42px; margin: 6px 0 10px; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.16em; font-size: 12px; }
+
+.panel, .room-card, .game-card, .challenge, .player-card, .modal-card {
+  background: rgba(16,19,28,0.92);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+.panel { padding: 18px; }
+.home-grid, .player-grid, .game-grid, .board { display: grid; gap: 14px; }
+.home-grid { grid-template-columns: 1fr 1fr; }
+.game-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); margin-bottom: 18px; }
+.player-grid { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); margin: 18px 0; }
+.board { grid-template-columns: repeat(3, 1fr); }
+
+label { display: grid; gap: 6px; margin: 12px 0; color: var(--muted); }
+input {
+  background: #0b0e16; color: var(--text); border: 1px solid var(--line);
+  border-radius: 12px; padding: 10px 12px;
+}
+
+.btn {
+  border: 0; border-radius: 12px; padding: 10px 14px; cursor: pointer; font-weight: 800;
+  color: white; background: #23283a;
+}
+.btn.primary { background: linear-gradient(135deg, #39ffb6, #1ecb8c); color: #062016; }
+.btn.accent { background: linear-gradient(135deg, #6d7cff, #8b5cff); }
+.btn.warn { background: var(--medium); color: #2a1b00; }
+.btn.danger { background: var(--danger); }
+.btn.ghost { background: transparent; border: 1px solid var(--line); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.game-card, .player-card, .challenge { padding: 14px; }
+.game-card { display: flex; justify-content: space-between; gap: 10px; align-items: center; cursor: pointer; }
+.game-card input { width: 18px; height: 18px; }
+.game-card small { color: var(--muted); }
+.tag { font-size: 11px; padding: 3px 8px; border-radius: 999px; background: rgba(255,255,255,0.08); }
+.tag.web { color: var(--easy); }
+.tag.pc { color: #9db0ff; }
+
+.lobby-head, .board-head { display: flex; justify-content: space-between; gap: 16px; align-items: end; }
+.room-card { display: flex; gap: 22px; padding: 14px 18px; }
+.room-card span { display: block; color: var(--muted); font-size: 12px; }
+.room-card strong { font-size: 22px; letter-spacing: 0.04em; }
+
+.timers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+.timer {
+  padding: 14px; border-radius: 16px; background: #10131c; border: 1px solid var(--line);
+}
+.timer .who { color: var(--muted); }
+.timer .clock { font-size: 36px; font-weight: 900; font-variant-numeric: tabular-nums; }
+.timer.low .clock { color: var(--hard); }
+.timer.dead { opacity: 0.45; }
+
+.game-layout { display: grid; grid-template-columns: 280px 1fr 280px; gap: 14px; }
+.challenge { min-height: 230px; display: flex; flex-direction: column; gap: 8px; }
+.challenge.easy { box-shadow: inset 0 0 0 1px rgba(57,255,182,0.45); }
+.challenge.medium { box-shadow: inset 0 0 0 1px rgba(255,176,32,0.45); }
+.challenge.hard { box-shadow: inset 0 0 0 1px rgba(255,59,92,0.5); }
+.diff { font-weight: 900; letter-spacing: 0.08em; font-size: 12px; }
+.easy .diff { color: var(--easy); }
+.medium .diff { color: var(--medium); }
+.hard .diff { color: var(--hard); }
+.challenge h3 { margin: 0; font-size: 22px; }
+.challenge p { color: var(--muted); flex: 1; }
+.lock { color: var(--hard); font-weight: 800; }
+
+.feed { display: flex; flex-direction: column; gap: 8px; max-height: 62vh; overflow: auto; }
+.feed-item { font-size: 13px; color: #d5dcf0; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.task-box, .validation, .malus-chip { margin-top: 12px; padding: 10px; border-radius: 12px; background: rgba(255,255,255,0.04); }
+.malus-chip { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+
+.modal {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.62); display: grid; place-items: center; z-index: 20;
+}
+.modal-card { width: min(640px, 92vw); padding: 22px; }
+.choice-grid { display: grid; gap: 10px; margin: 12px 0; }
+.choice {
+  text-align: left; padding: 12px; border-radius: 12px; border: 1px solid var(--line);
+  background: #0d111a; color: white; cursor: pointer;
+}
+.toast {
+  position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%);
+  background: #151926; border: 1px solid var(--line); padding: 10px 16px; border-radius: 12px; z-index: 30;
+}
+
+@media (max-width: 1200px) {
+  .game-layout, .home-grid, .board, .timers { grid-template-columns: 1fr; }
+}

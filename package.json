@@ -1,0 +1,48 @@
+{
+  "name": "link-our-pain",
+  "productName": "Link our PAIN",
+  "version": "1.0.0",
+  "description": "Battle Royale Multi-Jeux — timer de survie, défis et malus entre 2 et 4 joueurs.",
+  "main": "src/main/main.js",
+  "author": "ImAZEre",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "test": "node --test tests/*.test.js",
+    "dist": "electron-builder",
+    "dist:linux": "electron-builder --linux",
+    "dist:win": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.imazere.linkourpain",
+    "productName": "Link our PAIN",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Game"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    }
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  }
+}

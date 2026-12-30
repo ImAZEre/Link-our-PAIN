@@ -1,0 +1,242 @@
+{
+  "minecraft": {
+    "easy": [
+      "Premier abri : Construire un abri fermé avec une porte, un lit et au moins 4 torches.",
+      "Âge de pierre : Fabriquer un set complet d'outils en pierre (pioche, hache, pelle, épée).",
+      "Fer fondu : Miner et faire fondre 3 lingots de fer dans un four.",
+      "Pêcheur du dimanche : Fabriquer une canne à pêche et pêcher 1 poisson (ou trésor).",
+      "Éleveur débutant : Apprivoiser ou reproduire 2 animaux (vaches, moutons, cochons ou poulets).",
+      "Pain frais : Crafter 5 pains.",
+      "Bouclier prêt : Fabriquer un bouclier et bloquer une flèche de squelette avec.",
+      "Explorateur maritime : Fabriquer un bateau et parcourir au moins 100 blocs sur l'eau.",
+      "Premier monstre : Éliminer un Creeper sans qu'il n'explose.",
+      "Fleuriste : Récolter 5 types de fleurs différentes et fabriquer 5 teintures."
+    ],
+    "medium": [
+      "Chercheur de diamants : Miner au moins 1 diamant (en survie, sans commande).",
+      "Porte des enfers : Entrer dans le Nether.",
+      "Chasseur d'Enderman : Tuer un Enderman et récupérer sa perle de l'Ender.",
+      "Marchandage : Trouver un village et effectuer au moins 2 échanges avec un villageois.",
+      "Alchimiste en herbe : Trouver une forteresse.",
+      "Armure complète : S'équiper d'une armure complète en fer (casque, plastron, jambières, bottes).",
+      "Enchanteur : Fabriquer une table d'enchantement et enchanter un outil ou une arme.",
+      "Pilleur de trésor : Trouver une épave ou une ruine et ouvrir un coffre au trésor enfoui.",
+      "Saut de l'ange : Réussir un MLG Water Bucket depuis une hauteur d'au moins 25 blocs.",
+      "Garde du corps : Construire un Golem de fer dans un village ou près de ta base."
+    ],
+    "hard": [
+      "Tueur de Ghast : Renvoyer une boule de feu d'un Ghast pour le tuer dans le Nether.",
+      "Assaut de Bastion : Trouver un Bastion dans le Nether et piller au moins 4 coffres en survivant.",
+      "Chasseur de Wither : Obtenir un crâne de Wither Squelette dans une forteresse du Nether.",
+      "Raid victorieux : Déclencher un Raid dans un village et vaincre au moins 3 vagues.",
+      "Équipement en diamant : Crafter une pioche, une épée et un plastron en diamant.",
+      "Maître des potions : Accomplis 10 succès.",
+      "Va dans 5 structures différentes.",
+      "Troc en or : Échanger au moins 10 lingots d'or avec des Piglins.",
+      "Tête brûlée : Traverser un lac de lave sur un Strider avec une canne à pêche au champignon biscornu."
+    ]
+  },
+  "portal1": {
+    "easy": [
+      "Premiers pas : Terminer les salles de test 00, 01 et 02.",
+      "Double portail : Terminer la salle de test 04 en moins de 1 minute.",
+      "Bain de boules : Activer un récepteur de boule d'énergie dans n'importe quelle salle.",
+      "Caméra cassée : Détacher 3 caméras de surveillance des murs avec des portails.",
+      "Vitesse éclair : Finir la salle 06 ou 07 en moins de 45 secondes.",
+      "Portail minimal : Finir la salle 05 en utilisant 4 tirs de portail maximum.",
+      "Échauffement : Terminer n'importe quelles 2 salles de test consécutives."
+    ],
+    "medium": [
+      "Adieu petit cube : Terminer la salle 17 (le Cube de Voyage) en entier.",
+      "Nettoyage de tourelles : Renverser 5 tourelles dans la salle 16 sans mourir.",
+      "Triplé de salles : Terminer 3 salles de test consécutives entre la salle 10 et la salle 18.",
+      "Sans bouger la caméra : Réussir la salle 08 en tirant un maximum de 6 portails.",
+      "Acrobate : Terminer la salle 15 sans tomber dans l'eau toxique.",
+      "Sprint de test : Terminer la salle 13 en moins de 1 minute 15.",
+      "Sniper à portails : Éliminer une tourelle en faisant tomber un cube ou une autre tourelle dessus.",
+      "Évasion express : Terminer la salle 18 (l'ascenseur et les tourelles) sans mourir.",
+      "Collectionneur de caméras : Détruire 6 caméras de surveillance au cours d'une même session."
+    ],
+    "hard": [
+      "Fuite de la fournaise : Survivre à la salle 19 et s'échapper dans les coulisses d'Aperture sans mourir.",
+      "Chute de GLaDOS : Vaincre GLaDOS dans le combat final (tous les noyaux incinérés).",
+      "Speedrun express : Terminer 4 salles avancées (14 à 18) à la suite sans une seule mort.",
+      "Défi avancé : Terminer une salle en mode 'Salle Avancée' (Advanced Chamber).",
+      "Médaille de bronze+ : Obtenir au moins une médaille (Bronze, Argent ou Or) dans un Défi (Temps, Portails ou Pas).",
+      "Minimaliste extrême : Terminer la salle 18 avec moins de 12 portails tirés.",
+      "Tourelles pacifiste : Terminer la salle 16 sans détruire ni renverser une seule tourelle.",
+      "Parcours de l'enfer : Traverser toute la section des coulisses (après la salle 19 jusqu'à GLaDOS) sans mourir.",
+      "Maître de l'élan : Terminer la salle 15 en moins de 1 minute 30.",
+      "Sans filet : Terminer les salles 17, 18 et 19 à la suite sans mourir une seule fois."
+    ]
+  },
+  "cuphead": {
+    "easy": [
+      "Potager nettoyé : Battre The Root Pack (les légumes) en mode Normal ou Simple.",
+      "Boule de slime : Battre Goopy Le Grande en mode Simple ou Normal.",
+      "Première parade : Réussir 5 parades (Parry) au cours d'un même combat ou niveau.",
+      "Coureur de forêt : Terminer le niveau Run & Gun 'Forest Follies'.",
+      "Pièces en poche : Récupérer au moins 3 pièces d'or dans un niveau Run & Gun.",
+      "Super prêt : Charger et déclencher une Super Art (5 cartes) contre un boss.",
+      "Chasseur de grenouilles : Atteindre la phase finale (machine à sous) contre Ribby & Croaks."
+    ],
+    "medium": [
+      "Note A : Obtenir au moins le rang A- sur n'importe quel boss en mode Normal ou facile.",
+      "Sans dégâts phase 1 : Passer les 2 premières phases d'un boss de l'Île 1 sans perdre un seul PV.",
+      "Run & Gun propre : Terminer un gun and run sans mourir.",
+      "Maître de la parade : Réussir 10 parades au cours d'une même tentative de boss ou niveau.",
+      "Tir de base : Battre n'importe quel boss en utilisant uniquement le tir Peashooter (bleu)."
+    ],
+    "hard": [
+      "Rang A+ ou S : Obtenir un rang A+ (Normal) ou S (Expert) sur un boss.",
+      "No-Hit Boss : Battre n'importe quel boss en mode Normal sans prendre un seul dégât (3/3 PV).",
+      "Pacifiste Run & Gun : Terminer un niveau Run & Gun sans tuer aucun ennemi.",
+      "Double victoire : Battre 2 boss différents de l'Île 1 à la suite en mode Normal."
+    ]
+  },
+  "plagueinc": {
+    "easy": [
+      "Patient Zéro : Infecter 100 % de ton pays de départ.",
+      "Expansion rapide : Infecter au moins 10 pays différents avant que le remède n'atteigne 10 %.",
+      "Chasseur de bulles : Éclater 10 bulles d'ADN (rouges ou orange) en une partie.",
+      "Furtivité initiale : Infecter 1 million de personnes sans avoir acheté aucun symptôme.",
+      "Mutation surprise : Laisser la maladie muter un symptôme gratuitement et le garder.",
+      "Traversée des mers : Infecter un pays insulaire (Royaume-Uni, Japon, Australie ou Indonésie).",
+      "Épidémie continentale : Infecter tous les pays d'au moins un continent entier.",
+      "Gros budget ADN : Accumuler 20 points d'ADN en réserve simultanément.",
+      "Résistance climatique : Acheter Résistance au Froid 1 et Résistance à la Chaleur 1."
+    ],
+    "medium": [
+      "Conquête du Groenland : Infecter le Groenland (en démarrant ailleurs qu'au Groenland).",
+      "Madagascar sous contrôle : Infecter Madagascar avant que son port ne ferme.",
+      "Pandémie mondiale : Infecter au moins 50 % de la population mondiale.",
+      "Victoire Bactérie : Gagner une partie en mode Facile avec la Bactérie.",
+      "Zéro mort, 100% infecté : Infecter toute la planète (au moins 90 %) avec 0 mort.",
+      "Départ glacial : Démarrer en Islande ou au Groenland et infecter au moins 25 pays.",
+      "Virus instable : Infecter 30 pays avec le Virus sans jamais rétrograder de mutation."
+    ],
+    "hard": [
+      "Extinction Normale : Gagner une partie complète en mode Normal (Bactérie, Virus ou Champignon).",
+      "Mode Brutal : Infecter 100 % de la population mondiale en mode Brutal.",
+      "Course contre la montre : Gagner une partie en moins de 450 jours in-game.",
+      "Remède bloqué : Gagner une partie en gardant le remède en dessous de 50 %.",
+      "Départ impossible : Démarrer à Madagascar et infecter le Groenland et l'Islande.",
+      "Létalité précoce : Acheter un symptôme létal avant le jour 100 et infecter quand même 40 pays.",
+      "Sans transmission Air/Eau : Infecter 20 pays sans acheter aucune transmission Air ni Eau.",
+      "Victoire Brutale : Remporter une partie complète en mode Brutal."
+    ]
+  },
+  "stardew": {
+    "easy": [
+      "Premier salaire : Gagner au moins 500 po (pièces d'or) en une seule journée.",
+      "Pêcheur de rivière : Attraper 3 poissons différents dans la même journée.",
+      "Bûcheron : Récolter 100 morceaux de bois en une journée.",
+      "Cueilleur : Ramasser 5 objets de cueillette sauvage (foraging) différents.",
+      "Premier étage : Descendre de 5 étages dans les Mines.",
+      "Cuisinier ou Artisan : Fabriquer 3 objets différents depuis le menu d'artisanat.",
+      "Fermier actif : Planter et arroser au moins 15 graines.",
+      "Nettoyage de ferme : Casser 20 pierres et couper 20 mauvaises herbes."
+    ],
+    "medium": [
+      "Pêche parfaite : Réussir 2 captures 'Parfaites' à la pêche.",
+      "Descente minière : Descendre de 10 étages dans les Mines en une seule journée sans ascenseur.",
+      "Belle journée : Gagner au moins 2 500 po en une journée.",
+      "Chasseur de géodes : Trouver 3 géodes et les faire ouvrir chez Clint.",
+      "Panneau d'affichage : Accomplir une quête du tableau devant le magasin de Pierre.",
+      "Trésor pêché : Récupérer un coffre au trésor pendant la pêche (et attraper le poisson).",
+      "Collectionneur du musée : Donner un nouvel artéfact ou minéral au Musée de Gunther.",
+      "Vétéran des mines : Éliminer 10 monstres dans les Mines en une seule journée."
+    ],
+    "hard": [
+      "Pêcheur d'élite : Attraper un poisson difficile (Super Concombre, Esturgeon, Poisson-chat ou Poisson-lave).",
+      "Marathon de pêche : Attraper 10 poissons en une seule journée avec au moins 3 'Parfaits'.",
+      "Maître mineur : Miner au moins 15 minerais d'or ou 5 minerais d'iridium en une journée.",
+      "Sans égratignure : Descendre 10 étages dans les Mines sans manger de nourriture ni perdre plus de 25 % de vie.",
+      "Chef étoilé : Cuisiner 3 plats différents en une journée.",
+      "Sprint de l'aube à minuit : Compléter une quête spéciale (ou 2 quêtes classiques)."
+    ]
+  },
+  "hollowknight": {
+    "easy": [
+      "Chasseur de Geo : Récolter 250 Geo sans mourir.",
+      "Libérateur : Sauver une larve (Grub) emprisonnée.",
+      "Vengeur : Battre un ennemi géant (ex: Garde de coque / Husk Guard).",
+      "Plein d'âme : Remplir ta jauge d'Âme au maximum.",
+      "Voyageur : Utiliser une Station de Coléoptère pour changer de zone et explorer 5 salles.",
+      "Premier duel : Vaincre la Mère Gruz (Gruz Mother) ou le Faux Chevalier (False Knight).",
+      "Économiste : Trouver un coffre ou un tas de Geo caché."
+    ],
+    "medium": [
+      "Poche pleine : Récolter 750 Geo d'une traite sans mourir.",
+      "Sans soin : Traverser toute une zone complète (d'un banc à un autre loin) sans jamais se soigner.",
+      "Dames Mantes : Battre les Dames Mantes (Mantis Lords).",
+      "Colisée - Épreuve 1 : Terminer l'Épreuve du Guerrier au Colisée des Fous.",
+      "Sans charmes : Battre n'importe quel boss sans aucun charme équipé."
+    ]
+  },
+  "undertale": {
+    "easy": [
+      "Pacifiste débutant : Épargner 3 monstres consécutifs sans jamais attaquer.",
+      "Sortie des Ruines : Traverser les énigmes des Ruines jusqu'à la maison de Toriel.",
+      "Esquive propre : Terminer un combat aléatoire sans perdre un seul PV.",
+      "Coup critique : Réussir 2 frappes parfaitement centrées (critiques) en combat.",
+      "Bon voisin : Sauvegarder à 3 points de sauvegarde (étoiles jaunes) différents.",
+      "Blagueur : Utiliser 3 actions différentes dans le menu ACT lors d'un même combat."
+    ],
+    "medium": [
+      "Bataille de cœurs : Vaincre ou épargner Toriel.",
+      "Riche en G : Accumuler 500 G (pièces d'or) dans ton inventaire.",
+      "Sans objet de soin : Terminer un combat de boss (Papyrus, Muffet ou Mettaton) ou 3 combats classiques sans manger aucun objet."
+    ],
+    "hard": [
+      "Boss No-Hit : Terminer le combat contre Papyrus, Muffet ou Mettaton EX ou contre 3 mobs de suite sans perdre 1 seul PV."
+    ]
+  },
+  "chess": {
+    "easy": [
+      "Échauffement tactique : Résoudre 5 puzzles tactiques d'affilée.",
+      "Mise à l'abri : Faire un roque (petit ou grand) avant le 10e coup dans une partie.",
+      "Chasseur de pions : Capturer au moins 4 pions adverses dans une même partie.",
+      "Fourchette simple : Réussir une fourchette avec un Cavalier ou un Pion en partie.",
+      "Échec au roi : Mettre le roi adverse en échec 3 fois dans une même partie.",
+      "Victoire contre l'IA : Battre un bot avec au moins 0.5 fois ton elo.",
+      "Promotion : Promouvoir un pion en Dame dans une partie.",
+      "Échange de Dames : Forcer l'échange des Dames avant le 15e coup et continuer la partie.",
+      "Développement rapide : Sortir ses 2 Cavaliers et ses 2 Fous avant le 10e coup et gagner la game."
+    ],
+    "medium": [
+      "Série de puzzles : Résoudre 20 puzzles tactiques (avec au moins 8 réussites).",
+      "Victoire Blitz : Gagner deux parties en cadence Blitz (3+0, 3+2 ou 5+0) contre un joueur.",
+      "Faire un échec et mat.",
+      "Sans perdre la Dame : Gagner une partie sans jamais perdre sa Dame.",
+      "Double menace : Réussir une attaque à la découverte ou un clouage qui gagne une pièce.",
+      "Victoire Bullet : Gagner 3 parties de suite en Bullet (1+0 ou 2+1).",
+      "Prise en passant : Réaliser une prise en passant légale en partie.",
+      "Grand Roque : Gagner une partie après avoir fait un Grand Roque."
+    ],
+    "hard": [
+      "Série parfaite : Réussir 10 puzzles tactiques d'affilée sans aucune erreur.",
+      "Mat au Cavalier ou Fou : Donner le coup de mat final avec un Cavalier, un Fou ou un Pion.",
+      "Puzzle Storm 25+ : Atteindre un score de 25 ou plus en Puzzle Storm (Lichess) ou Puzzle Rush.",
+      "Doublé victorieux : Gagner 4 parties Blitz ou Bullet d'affilée.",
+      "Sans roquer : Gagner une partie contre un joueur sans jamais roquer.",
+      "Sacrifice de Dame : Gagner une partie après avoir sacrifié (ou perdu) sa Dame avant le 20e coup.",
+      "Mat éclair : Gagner une partie par échec et mat en moins de 20 coups.",
+      "IA Niveau 5 : Battre l'IA niveau 5 sur Lichess (ou un bot 1500+ sur Chess.com).",
+      "Précision chirurgicale : Gagner une partie avec 0 gaffe et plus de 80 % de précision selon l'analyse."
+    ]
+  },
+  "checkers": {
+    "easy": [
+      "Première prise : Capturer 3 pions adverses dans une partie.",
+      "Couronnement : Transformer un de tes pions en Dame.",
+      "Double saut : Réaliser une prise multiple de 2 pions en un seul coup.",
+      "Défense de base : Jouer 3 coups consécutifs sans perdre aucun pion.",
+      "Victoire débutant : Gagner une partie contre l'IA niveau 1.",
+      "Avance groupée : Amener 3 de tes pions dans la moitié de terrain adverse.",
+      "Échange équitable : Réaliser 3 échanges de pions dans une partie.",
+      "Dame active : Capturer au moins 2 pions adverses avec ta Dame.",
+      "Sprint tactique : Résoudre 3 puzzles sur Lidraughts."
+    ]
+  }
+}

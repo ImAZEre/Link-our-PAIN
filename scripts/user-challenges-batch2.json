@@ -1,0 +1,80 @@
+{
+  "checkers": {
+    "medium": [
+      "Triple prise : Réaliser une rafle (prise multiple) d'au moins 3 pions en un seul coup.",
+      "Victoire confirmée : Gagner deux parties contre un joueur en ligne.",
+      "Double Dame : Avoir 2 Dames simultanément sur le plateau.",
+      "Série de puzzles : Résoudre 6 puzzles sur Lidraughts.",
+      "Chasseur de Dame : Capturer une Dame adverse.",
+      "Victoire rapide : Gagner une partie en cadence Blitz (3+0 ou 5+0).",
+      "Blocage : Coincer au moins 2 pions adverses qui ne peuvent plus bouger.",
+      "Sans Dame adverse : Gagner une partie sans laisser l'adversaire faire une seule Dame.",
+      "Sacrifice gagnant : Donner volontairement 1 pion pour en reprendre 2 ou plus au coup suivant."
+    ],
+    "hard": [
+      "Quadruple rafle : Réaliser une rafle de 4 pions (ou plus) en un seul coup.",
+      "Victoire sans Dame : Gagner une partie sans jamais créer de Dame.",
+      "Doublé aux Dames : Gagner 2 parties d'affilée contre des joueurs ou IA niveau 3+.",
+      "IA Niveau 4 : Battre l'IA niveau 4 sur Lidraughts.",
+      "Perfection tactique : Résoudre 8 puzzles d'affilée sans erreur sur Lidraughts.",
+      "Armada de Dames : Avoir 3 Dames simultanément sur le plateau et gagner.",
+      "Remontada : Gagner une partie après avoir eu au moins 2 pions de retard.",
+      "Victoire éclair : Gagner une partie en moins de 2 minutes au chrono.",
+      "Écrasement total : Terminer la partie avec au moins 6 pions/Dames encore en jeu.",
+      "Bullet Dames : Gagner une partie en cadence Bullet (1+0 ou 2+1)."
+    ]
+  },
+  "snake": {
+    "easy": [
+
+        "Petit creux : Atteindre un score de 15 pommes en mode Classique.",
+        "Vitesse lente : Atteindre 20 pommes en mode Tortue (lent).",
+        "Gourmandise : Manger 25 pommes en mode Multi-pommes (3 ou 5 pommes).",
+        "Mode Portail : Atteindre un score de 15 pommes en mode Portail.",
+        "Mode Sans Mur : Atteindre un score de 20 pommes en mode Sans Mur (Peaceful/Pass-through).",
+        "Grande carte : Atteindre un score de 20 pommes sur la grande carte.",
+        "Petite carte : Atteindre un score de 10 pommes sur la petite carte.",
+        "Mode Clé : Ouvrir 5 coffres (score 5) en mode Clé.",
+        "Survie 45s : Survivre 2 minutes en mode Classique tout en mangeant au moins 10 pommes.",
+        "Mode Fromage : Atteindre un score de 15 en mode Fromage."
+    ],
+    "medium": [
+      "Bon appétit : Atteindre un score de 35 pommes en mode Classique.",
+      "Vitesse rapide : Atteindre un score de 20 pommes en mode Rapide (Guépard).",
+      "Mode Mur : Atteindre un score de 20 pommes en mode Murs (qui apparaissent).",
+      "Mode Jumeaux : Atteindre un score de 20 pommes en mode Twin (changement de tête/queue).",
+      "Petite carte serrée : Atteindre un score de 20 pommes sur la petite carte en vitesse normale.",
+      "Mode Blender : Atteindre un score de 15 pommes en mode Blender (multi-modes).",
+      "Mode Yin-Yang : Atteindre un score de 15 pommes en mode Yin-Yang.",
+      "Vitesse + Multi : Atteindre 35 pommes en vitesse Rapide avec 5 pommes à l'écran.",
+      "Mode Poison : Atteindre un score de 20 pommes en mode Poison.",
+      "Sprint 25 : Manger 25 pommes en mode Classique en moins de 1 minute."
+    ],
+    "hard": [
+      "Serpent géant : Atteindre un score de 60 pommes en mode Classique.",
+      "Éclair rapide : Atteindre un score de 40 pommes en mode Rapide (Guépard).",
+      "Claustrophobie : Atteindre un score de 35 pommes sur la petite carte.",
+      "Maître des murs : Atteindre un score de 35 pommes en mode Murs.",
+      "Chaos Blender : Atteindre un score de 30 pommes en mode Blender.",
+      "Jumeaux rapides : Atteindre un score de 25 pommes en mode Twin + vitesse Rapide.",
+      "Portail fou : Atteindre un score de 35 pommes en mode Portail + vitesse Rapide.",
+      "Mode Clé Expert : Atteindre un score de 25 en mode Clé.",
+      "Serpent infini : Atteindre un score de 80 pommes en mode 5 pommes (vitesse normale ou rapide).",
+      "Sans erreur : Faire 2 parties de suite à plus de 30 pommes en mode Classique."
+    ]
+  },
+  "tetris": {
+    "easy": [
+      "Premier Tetris : Réaliser un 'Tetris' (effacer 4 lignes d'un coup avec la barre I).",
+      "Nettoyage : Effacer 20 lignes dans n'importe quel mode (40L, Blitz ou Zen).",
+      "Combo x3 : Réaliser un combo de 3 effacements de lignes consécutifs.",
+      "Score Blitz 15k : Atteindre 15 000 points en mode Blitz.",
+      "Sans Hold : Effacer 15 lignes en 40L ou Zen sans jamais utiliser la touche Hold (Réserve).",
+      "Hard Drop : Effacer 10 lignes en utilisant uniquement le Hard Drop (chute instantanée).",
+      "Double Tetris : Faire 2 Tetris (4 lignes) dans la même partie.",
+      "Finir 40L : Terminer un mode 40 Lines (peu importe le temps).",
+      "Niveau 5 : Atteindre le niveau 5 en mode Blitz ou Zen.",
+      "Double Combo : Faire un effacement Double (2 lignes) suivi immédiatement d'un autre effacement."
+    ]
+  }
+}

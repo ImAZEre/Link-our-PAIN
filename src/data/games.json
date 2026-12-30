@@ -1,0 +1,150 @@
+{
+  "games": [
+    {
+      "id": "minecraft",
+      "name": "Minecraft",
+      "type": "pc",
+      "steamAppId": null,
+      "launch": { "kind": "minecraft" },
+      "detect": {
+        "linux": [
+          "~/.minecraft",
+          "~/.local/share/PrismLauncher",
+          "~/.local/share/multimc",
+          "~/.lunarclient",
+          "~/Jeux/minecraft"
+        ],
+        "windows": [
+          "%APPDATA%\\.minecraft",
+          "%LOCALAPPDATA%\\Programs\\PrismLauncher",
+          "%USERPROFILE%\\.lunarclient"
+        ],
+        "executables": ["minecraft-launcher", "prismlauncher", "multimc", "lunarclient"],
+        "folderNames": ["Minecraft", "minecraft"]
+      }
+    },
+    {
+      "id": "portal1",
+      "name": "Portal 1",
+      "type": "pc",
+      "steamAppId": 400,
+      "launch": { "kind": "steam", "appId": 400 },
+      "detect": {
+        "folderNames": ["Portal"],
+        "executables": ["portal", "hl2.exe", "portal.exe"]
+      }
+    },
+    {
+      "id": "cuphead",
+      "name": "Cuphead",
+      "type": "pc",
+      "steamAppId": 268910,
+      "launch": { "kind": "steam", "appId": 268910 },
+      "detect": {
+        "folderNames": ["Cuphead"],
+        "executables": ["Cuphead.exe", "cuphead"]
+      }
+    },
+    {
+      "id": "plagueinc",
+      "name": "Plague Inc.",
+      "type": "pc",
+      "steamAppId": 246620,
+      "launch": { "kind": "steam", "appId": 246620 },
+      "detect": {
+        "folderNames": ["PlagueInc", "Plague Inc Evolved", "Plague Inc. Evolved"],
+        "executables": ["PlagueIncEvolved", "PlagueIncEvolved.exe"]
+      }
+    },
+    {
+      "id": "stardew",
+      "name": "Stardew Valley",
+      "type": "pc",
+      "steamAppId": 413150,
+      "launch": { "kind": "steam", "appId": 413150 },
+      "detect": {
+        "folderNames": ["Stardew Valley"],
+        "executables": ["Stardew Valley", "StardewValley.exe", "StardewValley"]
+      }
+    },
+    {
+      "id": "hollowknight",
+      "name": "Hollow Knight",
+      "type": "pc",
+      "steamAppId": 367520,
+      "launch": { "kind": "steam", "appId": 367520 },
+      "detect": {
+        "folderNames": ["Hollow Knight"],
+        "executables": ["hollow_knight", "hollow_knight.exe"]
+      }
+    },
+    {
+      "id": "undertale",
+      "name": "Undertale",
+      "type": "pc",
+      "steamAppId": 391540,
+      "launch": { "kind": "steam", "appId": 391540 },
+      "detect": {
+        "folderNames": ["Undertale"],
+        "executables": ["UNDERTALE", "UNDERTALE.exe"]
+      }
+    },
+    {
+      "id": "chess",
+      "name": "Échecs",
+      "type": "web",
+      "url": "https://www.chess.com/",
+      "altUrl": "https://lichess.org/",
+      "alwaysAvailable": true
+    },
+    {
+      "id": "checkers",
+      "name": "Dames",
+      "type": "web",
+      "url": "https://lidraughts.org/",
+      "alwaysAvailable": true
+    },
+    {
+      "id": "snake",
+      "name": "Google Snake",
+      "type": "web",
+      "url": "https://www.google.com/fbx?fbx=snake_arcade",
+      "alwaysAvailable": true
+    },
+    {
+      "id": "tetris",
+      "name": "Tetris (TETR.IO)",
+      "type": "web",
+      "url": "https://tetr.io/",
+      "alwaysAvailable": true
+    },
+    {
+      "id": "openguessr",
+      "name": "OpenGuessr",
+      "type": "web",
+      "url": "https://openguessr.com/",
+      "alwaysAvailable": true
+    },
+    {
+      "id": "openfront",
+      "name": "OpenFront",
+      "type": "web",
+      "url": "https://openfront.io/",
+      "alwaysAvailable": true
+    },
+    {
+      "id": "krillion",
+      "name": "Krillion.io",
+      "type": "web",
+      "url": "https://krillion.io/",
+      "alwaysAvailable": true
+    },
+    {
+      "id": "minellion",
+      "name": "Minellion.io",
+      "type": "web",
+      "url": "https://minellion.io/",
+      "alwaysAvailable": true
+    }
+  ]
+}

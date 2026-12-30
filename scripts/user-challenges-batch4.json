@@ -1,0 +1,116 @@
+{
+  "krillion": {
+    "easy": [
+      "Premier round : Terminer une manche complète de Krillion.io sans aucun timeout.",
+      "Réponse rare : Trouver au moins 1 réponse de rang Rare (ou supérieur) au cours d'une partie.",
+      "Zéro déchet : Finir une partie en ayant au maximum 2 réponses rejetées / invalides.",
+      "Échauffement multi-thème : Valider 3 réponses correctes d'affilée sans erreur.",
+      "Chasseur de multiplicateur : Obtenir une réponse qui rapporte un gros bonus de rareté (au-dessus du rang Common).",
+      "Vitesse éclair : Répondre à au moins 4 questions en moins de 10 secondes chacune sur une même partie.",
+      "Début propre : Réussir les 3 premières questions d'une manche du premier coup.",
+      "Survie express : Terminer une partie en restant au-dessus de la moitié du score moyen de ta session.",
+      "Curieux : Valider des réponses sur au moins 3 catégories/thèmes différents au cours de la partie.",
+      "Doublé rapide : Terminer 2 parties complètes en moins de 5 minutes au total."
+    ],
+    "medium": [
+      "Série de manches : Terminer 4 parties complètes d'affilée sans aucun timeout.",
+      "Chasse aux pépites : Placer 3 réponses Rares (ou supérieures) dans une même partie.",
+      "Coup de maître : Obtenir une réponse ultra-rare / jackpot (le palier de rareté le plus haut du jeu) sur n'importe quelle manche.",
+      "Précision chirurgicale : Finir une partie avec 0 réponse rejetée et au moins 75 % de bonnes réponses.",
+      "Marathon Krillion : Cumuler 5 parties complètes en gardant une moyenne d'au moins 1 réponse rare par partie.",
+      "Combo de rareté : Enchaîner 2 réponses Rares (ou mieux) d'affilée au cours d'une même manche.",
+      "Top score de session : Battre ton meilleur score de la session en cours sur une partie complète.",
+      "Sans filet : Finir 2 parties d'affilée sans utiliser d'indice ni perdre de temps sur des réponses refusées.",
+      "Polyvalent : Valider au moins 1 réponse dans 5 thèmes/catégories différents sur l'ensemble de tes parties.",
+      "Régularité : Faire 3 parties consécutives avec au moins 5 réponses acceptées chacune."
+    ],
+    "hard": [
+      "Double jackpot : Obtenir 2 réponses ultra-rares / maximales au cours de ta session.",
+      "Full Rare : Terminer une partie complète en n'ayant aucune réponse Basic ou Common sur les réponses validées.",
+      "Série parfaite : Finir 3 parties d'affilée avec 0 réponse rejetée et aucun timeout.",
+      "Chasseur de records : Cumuler 6 parties complètes en battant ton score de départ d'au moins 50 %.",
+      "Blitz cérébral : Terminer 2 parties complètes en répondant à chaque question en moins de 8 secondes.",
+      "Maître de la rareté : Placer 5 réponses Rares (ou supérieures) dans une seule et même partie.",
+      "Endurance Krillion : Enchaîner 6 parties consécutives sans abandonner ni avoir de timeout.",
+      "Sans erreur sur la durée : Réussir 10 réponses acceptées d'affilée (toutes parties confondues) sans rejet.",
+      "Grand Chelem : Terminer 4 parties sur des thèmes variés en obtenant au moins 1 réponse Rare+ sur chacune.",
+      "Roi de Krillion : Faire 1 partie Full Rare (ou avec jackpot) ET enchaîner 3 parties sans aucun timeout."
+    ]
+  },
+  "openguessr": {
+    "easy": [
+      "Bon continent : Trouver le bon continent sur 3 manches d'affilée.",
+      "Bon pays : Trouver exactement le bon pays sur 1 manche.",
+      "Score 10 000 : Atteindre un total de 10 000 points sur une partie de 5 manches.",
+      "Précision 500 km : Placer son point à moins de 500 km de la cible sur une manche.",
+      "Sans bouger (1 manche) : Faire au moins 2 500 points sur une manche sans déplacer la caméra (No Move).",
+      "Chasseur de panneaux : Trouver le bon pays sur une manche en lisant un panneau ou une langue.",
+      "Série de 2 pays : Trouver le bon pays 2 fois dans une même partie de 5 manches.",
+      "Coup de 3 500 : Obtenir au moins 3 500 points sur une seule manche.",
+      "Europe trouvée : Identifier correctement un pays européen sur une manche.",
+      "Vite fait : Faire un guess en moins de 10 secondes et obtenir au moins 2 000 points."
+    ],
+    "medium": [
+      "Score 15 000 : Atteindre au moins 15 000 points sur une partie complète de 5 manches.",
+      "Précision 100 km : Placer son point à moins de 100 km de la cible sur une manche.",
+      "Série de 3 pays : Trouver le bon pays sur 3 manches consécutives.",
+      "Score 4 500+ : Obtenir au moins 4 500 points sur une seule manche.",
+      "Mode No Move : Faire au moins 12 000 points sur 5 manches sans jamais se déplacer.",
+      "Asie ou Amérique du Sud : Trouver le bon pays sur une manche située en Asie ou en Amérique du Sud.",
+      "Sprint 15s : Terminer une manche en moins de 15 secondes avec plus de 3 500 points.",
+      "Zéro erreur continent : Avoir le bon continent sur les 5 manches d'une partie.",
+      "Ville trouvée : Trouver la bonne ville (ou à moins de 30 km) sur une manche.",
+      "Streak x4 : Réussir un Country Streak de 4 pays d'affilée."
+    ],
+    "hard": [
+      "Score 20 000+ : Atteindre au moins 20 000 points sur une partie de 5 manches.",
+      "Sniper 10 km : Placer son point à moins de 10 km de la cible (ou 4 950+ points).",
+      "Sans faute pays : Trouver le bon pays sur les 5 manches d'une même partie (5/5).",
+      "NMPZ : Obtenir 3 500+ points sur une manche sans bouger, sans tourner ni zoomer.",
+      "Streak x7 : Réussir un Country Streak de 7 pays d'affilée.",
+      "Score 4 990+ : Obtenir quasiment le score parfait (4 990+ points) sur une manche.",
+      "Speedrun 15k : Faire 15 000 points sur 5 manches en mettant moins de 15 secondes par manche.",
+      "No Move 17k : Atteindre 17 000 points sur 5 manches sans jamais se déplacer.",
+      "Double Sniper : Faire 2 manches à moins de 50 km dans la même partie.",
+      "Expert mondial : Trouver le bon pays sur 3 continents différents dans la même partie avec 18 000+ points."
+    ]
+  },
+  "openfront": {
+    "easy": [
+      "Première expansion : Atteindre 2 % de contrôle de la carte dans une partie.",
+      "Bâtisseur : Construire au moins 1 Ville et 1 Port.",
+      "Diplomate : Former une alliance officielle avec un autre joueur.",
+      "Force de frappe : Atteindre 50 000 troupes en réserve.",
+      "Première conquête : Éliminer complètement 1 bot ou 1 joueur voisin.",
+      "Commerce maritime : Générer des revenus grâce à des bateaux de commerce depuis ton port.",
+      "Défenseur : Construire un Poste de Défense (Defense Post) sur ta frontière.",
+      "Survie 3 minutes : Survivre au moins 3 minutes en partie multijoueur.",
+      "Top 15 : Entrer dans le Top 15 du classement d'une partie.",
+      "Débarquement : Lancer une invasion navale réussie sur une côte ennemie ou neutre."
+    ],
+    "medium": [
+      "Puissance régionale : Atteindre 10 % de contrôle de la carte.",
+      "Top 5 : Atteindre le Top 5 du classement en partie multijoueur.",
+      "Puissance nucléaire : Construire un Silo à missiles et lancer une Bombe Atomique sur un ennemi.",
+      "Armée massive : Atteindre 250 000 troupes simultanément.",
+      "Conquérant : Éliminer 3 joueurs/bots au cours de la même partie.",
+      "Métropole : Posséder au moins 4 Villes et 2 Ports simultanément.",
+      "Roi de l'or : Accumuler 500 000 d'or en banque.",
+      "Bouclier SAM : Construire un lanceur SAM et intercepter un missile ennemi (ou en placer 2).",
+      "Trahison payante : Survivre à une guerre sur 2 fronts pendant 1 minute et gagner du territoire.",
+      "Amiral : Construire un Navire de guerre (Warship) et couler un navire ennemi ou sécuriser une mer."
+    ],
+    "hard": [
+      "Superpuissance : Atteindre 25 % de contrôle de la carte en partie multijoueur.",
+      "Bombe H : Lancer une Bombe à Hydrogène (Hydrogen Bomb) sur un adversaire.",
+      "Top 2 : Atteindre le Top 2 d'une partie multijoueur.",
+      "Victoire totale : Remporter une partie complète (atteindre 80 %+ ou victoire d'équipe).",
+      "Armée colossale : Atteindre 1 000 000 de troupes.",
+      "MIRV : Débloquer et lancer un missile MIRV (ou 3 Bombes Atomiques dans la même partie).",
+      "Empereur maritime : Contrôler entièrement une île/continent et réussir 2 débarquements majeurs.",
+      "Résistance héroïque : Passer sous les 2 % de territoire après une attaque puis remonter dans le Top 5.",
+      "Empire industriel : Posséder 10 bâtiments (Villes/Ports/Silos) en même temps.",
+      "Nettoyage express : Éliminer 5 joueurs/bots dans la même partie."
+    ]
+  }
+}

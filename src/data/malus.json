@@ -1,0 +1,906 @@
+{
+  "schemaVersion": 2,
+  "note": "Catalogue utilisateur : 100 malus. Moyen = medium, Difficile = heavy. stack toggle = 2x annule.",
+  "malus": [
+    {
+      "id": "duck_walk",
+      "name": "Canard promeneur",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Un canard animé traverse lentement l'écran en faisant coin-coin et gêne la vue."
+    },
+    {
+      "id": "fake_popup",
+      "name": "Pubs de 2005",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 40000,
+      "stack": "intensity",
+      "description": "Des fausses fenêtres pop-up publicitaires apparaissent toutes les 8 secondes (fermables en cliquant)."
+    },
+    {
+      "id": "blur_light",
+      "name": "Brouillard léger",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 35000,
+      "stack": "intensity",
+      "description": "Un léger flou gaussien recouvre tout l'écran."
+    },
+    {
+      "id": "confetti",
+      "name": "Pluie de confettis",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 30000,
+      "stack": "intensity",
+      "description": "Une pluie dense de confettis colorés tombe sur tout l'écran."
+    },
+    {
+      "id": "dead_pixels",
+      "name": "Pixels morts",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 60000,
+      "stack": "intensity",
+      "description": "50 gros pixels noirs/verts clignotants apparaissent aléatoirement sur l'écran."
+    },
+    {
+      "id": "screen_fly",
+      "name": "Mouche sur l'écran",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 50000,
+      "stack": "intensity",
+      "description": "Une mouche réaliste bourdonne et se déplace de façon erratique sur l'écran."
+    },
+    {
+      "id": "sepia",
+      "name": "Filtre Sépia",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 60000,
+      "stack": "refresh",
+      "description": "Un filtre vieux film sépia avec rayures recouvre l'écran."
+    },
+    {
+      "id": "screen_crack",
+      "name": "Écran fissuré",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 60000,
+      "stack": "refresh",
+      "description": "Un overlay de vitre brisée très réaliste masque partiellement la visibilité."
+    },
+    {
+      "id": "vignette_dark",
+      "name": "Vignette sombre",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Les bords de l'écran deviennent très sombres (effet tunnel léger)."
+    },
+    {
+      "id": "fake_update",
+      "name": "Fausse mise à jour Windows",
+      "category": "overlay",
+      "intensity": "heavy",
+      "durationMs": 25000,
+      "stack": "refresh",
+      "description": "Un écran bleu/noir « Mise à jour en cours 98% » opaque à 85% recouvre l'écran."
+    },
+    {
+      "id": "tunnel_extreme",
+      "name": "Vision Tunnel Extrême",
+      "category": "overlay",
+      "intensity": "heavy",
+      "durationMs": 40000,
+      "stack": "refresh",
+      "description": "Seul un petit cercle autour de la souris reste visible, le reste est noir."
+    },
+    {
+      "id": "flashbang",
+      "name": "Flashbang",
+      "category": "overlay",
+      "intensity": "heavy",
+      "durationMs": 15000,
+      "stack": "intensity",
+      "description": "L'écran devient tout blanc avec un sifflement aigu, puis revient progressivement."
+    },
+    {
+      "id": "blur_heavy",
+      "name": "Brouillard épais",
+      "category": "overlay",
+      "intensity": "heavy",
+      "durationMs": 35000,
+      "stack": "intensity",
+      "description": "Un flou gaussien très fort rend les petits textes presque illisibles."
+    },
+    {
+      "id": "mirror_screen",
+      "name": "Effet Miroir Horizontal",
+      "category": "overlay",
+      "intensity": "heavy",
+      "durationMs": 45000,
+      "stack": "toggle",
+      "description": "L'affichage est inversé gauche/droite (2x annule l'effet)."
+    },
+    {
+      "id": "strobe_soft",
+      "name": "Stroboscope doux",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 25000,
+      "stack": "refresh",
+      "description": "Un léger filtre de couleur change de teinte toutes les 2 secondes."
+    },
+    {
+      "id": "rain_drops",
+      "name": "Gouttes de pluie",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 50000,
+      "stack": "intensity",
+      "description": "De grosses gouttes d'eau coulent sur l'écran comme sur un pare-brise."
+    },
+    {
+      "id": "fake_bsod",
+      "name": "Faux BSOD partiel",
+      "category": "overlay",
+      "intensity": "heavy",
+      "durationMs": 20000,
+      "stack": "refresh",
+      "description": "Un faux écran bleu de plantage s'affiche au centre sur 60% de l'écran."
+    },
+    {
+      "id": "coffee_stain",
+      "name": "Tache de café",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 60000,
+      "stack": "intensity",
+      "description": "Une grosse tache marron semi-transparente reste collée au milieu de l'écran."
+    },
+    {
+      "id": "quake_zoom",
+      "name": "Zoom 120% instable",
+      "category": "overlay",
+      "intensity": "heavy",
+      "durationMs": 35000,
+      "stack": "refresh",
+      "description": "L'écran tremble légèrement comme lors d'un tremblement de terre."
+    },
+    {
+      "id": "breaking_news",
+      "name": "Bandeau Breaking News",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Un énorme bandeau d'infos défilant masque le bas de l'écran."
+    },
+    {
+      "id": "sleeping_cat",
+      "name": "Chat qui dort",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 50000,
+      "stack": "intensity",
+      "description": "Un gros chat animé s'installe au centre-bas de l'écran et remue la queue."
+    },
+    {
+      "id": "invert_colors",
+      "name": "Mode Négatif",
+      "category": "overlay",
+      "intensity": "heavy",
+      "durationMs": 45000,
+      "stack": "toggle",
+      "description": "Toutes les couleurs affichées sont inversées en négatif (2x remet normal)."
+    },
+    {
+      "id": "static_noise",
+      "name": "Neige télévisée",
+      "category": "overlay",
+      "intensity": "heavy",
+      "durationMs": 30000,
+      "stack": "intensity",
+      "description": "Un grain de neige TV semi-transparent perturbe toute l'image."
+    },
+    {
+      "id": "infinite_load",
+      "name": "Faux chargement infini",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Un gros icône de chargement tourne en plein milieu du viseur/centre."
+    },
+    {
+      "id": "meme_rain",
+      "name": "Pluie de mèmes",
+      "category": "overlay",
+      "intensity": "heavy",
+      "durationMs": 35000,
+      "stack": "intensity",
+      "description": "Des images de mèmes rebondissent façon logo DVD partout sur l'écran."
+    },
+    {
+      "id": "bad_3d",
+      "name": "Lunettes 3D ratées",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "refresh",
+      "description": "Un décalage chromatique rouge/cyan donne une impression de flou 3D."
+    },
+    {
+      "id": "red_curtain",
+      "name": "Rideau qui tombe",
+      "category": "overlay",
+      "intensity": "heavy",
+      "durationMs": 30000,
+      "stack": "refresh",
+      "description": "La moitié supérieure de l'écran est masquée par un rideau rouge."
+    },
+    {
+      "id": "fake_twitch",
+      "name": "Faux chat Twitch",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Un faux chat qui spamme des messages recouvre le tiers droit de l'écran."
+    },
+    {
+      "id": "gameboy",
+      "name": "Mode GameBoy",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 50000,
+      "stack": "refresh",
+      "description": "Un filtre vert monochrome pixelisé recouvre l'écran."
+    },
+    {
+      "id": "giant_target",
+      "name": "Cible géante",
+      "category": "overlay",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "refresh",
+      "description": "Une grille rouge opaque à 30% quadrille entièrement l'écran."
+    },
+    {
+      "id": "duck_steal_cursor",
+      "name": "Canard voleur de souris",
+      "category": "input",
+      "intensity": "heavy",
+      "durationMs": 50000,
+      "stack": "intensity",
+      "description": "Toutes les 12 secondes, un canard attrape ton curseur et le tire vers un bord de l'écran."
+    },
+    {
+      "id": "invert_mouse_axes",
+      "name": "Souris inversée (X & Y)",
+      "category": "input",
+      "intensity": "heavy",
+      "durationMs": 40000,
+      "stack": "toggle",
+      "description": "Les mouvements de la souris sont totalement inversés (2x remet à l'endroit)."
+    },
+    {
+      "id": "invert_mouse_x",
+      "name": "Axe X inversé",
+      "category": "input",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "toggle",
+      "description": "Gauche et droite de la souris sont inversés (2x annule)."
+    },
+    {
+      "id": "invert_mouse_y",
+      "name": "Axe Y inversé",
+      "category": "input",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "toggle",
+      "description": "Haut et bas de la souris sont inversés (2x annule)."
+    },
+    {
+      "id": "swap_mouse_buttons",
+      "name": "Clics inversés",
+      "category": "input",
+      "intensity": "heavy",
+      "durationMs": 45000,
+      "stack": "toggle",
+      "description": "Le clic gauche et le clic droit sont échangés (2x remet normal)."
+    },
+    {
+      "id": "cursor_teleport",
+      "name": "Micro-téléportation",
+      "category": "input",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Toutes les 5 secondes, le curseur se téléporte de 80 pixels dans une direction aléatoire."
+    },
+    {
+      "id": "drunk_cursor",
+      "name": "Curseur ivre",
+      "category": "input",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Le curseur oscille légèrement en permanence comme s'il avait bu."
+    },
+    {
+      "id": "giant_cursor",
+      "name": "Curseur géant",
+      "category": "input",
+      "intensity": "medium",
+      "durationMs": 50000,
+      "stack": "refresh",
+      "description": "Un faux curseur 5x trop gros suit ta souris et cache où tu cliques."
+    },
+    {
+      "id": "invisible_cursor",
+      "name": "Curseur invisible",
+      "category": "input",
+      "intensity": "heavy",
+      "durationMs": 30000,
+      "stack": "refresh",
+      "description": "Le curseur de la souris est masqué (ou recouvert d'un leurre immobile)."
+    },
+    {
+      "id": "snail_mouse",
+      "name": "Souris escargot",
+      "category": "input",
+      "intensity": "medium",
+      "durationMs": 40000,
+      "stack": "refresh",
+      "description": "La sensibilité de la souris est fortement réduite."
+    },
+    {
+      "id": "hyper_mouse",
+      "name": "Souris hyperactive",
+      "category": "input",
+      "intensity": "heavy",
+      "durationMs": 35000,
+      "stack": "refresh",
+      "description": "La sensibilité de la souris est multipliée par 3."
+    },
+    {
+      "id": "corner_magnet",
+      "name": "Aimant de bordure",
+      "category": "input",
+      "intensity": "heavy",
+      "durationMs": 40000,
+      "stack": "refresh",
+      "description": "Le curseur est doucement attiré vers le coin supérieur gauche en continu."
+    },
+    {
+      "id": "force_double_click",
+      "name": "Double-clic forcé",
+      "category": "input",
+      "intensity": "medium",
+      "durationMs": 40000,
+      "stack": "refresh",
+      "description": "Chaque clic gauche déclenche un double-clic automatique."
+    },
+    {
+      "id": "crazy_wheel",
+      "name": "Molette folle",
+      "category": "input",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "La molette de la souris défile aléatoirement vers le haut ou le bas toutes les 6s."
+    },
+    {
+      "id": "cursor_freeze",
+      "name": "Pause forcée du curseur",
+      "category": "input",
+      "intensity": "heavy",
+      "durationMs": 35000,
+      "stack": "intensity",
+      "description": "Toutes les 8 secondes, la souris se fige pendant 1,5 seconde."
+    },
+    {
+      "id": "space_capricious",
+      "name": "Clavier capricieux (Espace)",
+      "category": "input",
+      "intensity": "heavy",
+      "durationMs": 35000,
+      "stack": "refresh",
+      "description": "La touche Espace a 30% de chance de ne pas s'activer ou de s'activer deux fois."
+    },
+    {
+      "id": "caps_chaos",
+      "name": "Majuscules forcées",
+      "category": "input",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "refresh",
+      "description": "Le verrouillage majuscule s'active et se désactive aléatoirement."
+    },
+    {
+      "id": "cursor_clones",
+      "name": "Clones de curseur",
+      "category": "input",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "8 faux curseurs bougent en miroir autour de ton vrai curseur."
+    },
+    {
+      "id": "mouse_gravity",
+      "name": "Gravité sur la souris",
+      "category": "input",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Ton curseur tombe lentement vers le bas de l'écran si tu ne le remontes pas."
+    },
+    {
+      "id": "mouse_lag",
+      "name": "Délai de souris",
+      "category": "input",
+      "intensity": "heavy",
+      "durationMs": 30000,
+      "stack": "refresh",
+      "description": "Un léger décalage s'ajoute aux déplacements du curseur."
+    },
+    {
+      "id": "bounce_mouse",
+      "name": "Souris rebondissante",
+      "category": "input",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "refresh",
+      "description": "Quand le curseur touche un bord de l'écran, il rebondit vers le centre."
+    },
+    {
+      "id": "ghost_click",
+      "name": "Clic fantôme",
+      "category": "input",
+      "intensity": "heavy",
+      "durationMs": 40000,
+      "stack": "intensity",
+      "description": "Un clic droit aléatoire est envoyé toutes les 10 secondes."
+    },
+    {
+      "id": "cursor_trail",
+      "name": "Traînée aveuglante",
+      "category": "input",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Ta souris laisse une épaisse traînée fluo qui met 3 secondes à disparaître."
+    },
+    {
+      "id": "fake_alt_tab",
+      "name": "Touche Alt-Tab farceuse",
+      "category": "input",
+      "intensity": "heavy",
+      "durationMs": 25000,
+      "stack": "refresh",
+      "description": "Une fois pendant la durée, la fenêtre de l'app passe au premier plan pendant 2s."
+    },
+    {
+      "id": "forbidden_zone",
+      "name": "Zone interdite",
+      "category": "input",
+      "intensity": "heavy",
+      "durationMs": 40000,
+      "stack": "refresh",
+      "description": "Une zone circulaire rouge au centre repousse ton curseur si tu essaies d'y entrer."
+    },
+    {
+      "id": "creeper_hiss",
+      "name": "Sifflement de Creeper",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 60000,
+      "stack": "intensity",
+      "description": "Un bruit de Creeper prêt à exploser se joue aléatoirement toutes les 12-20s."
+    },
+    {
+      "id": "elevator_music",
+      "name": "Musique d'ascenseur",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 60000,
+      "stack": "refresh",
+      "description": "Une musique d'ascenseur très répétitive tourne en boucle par-dessus ton jeu."
+    },
+    {
+      "id": "fake_discord",
+      "name": "Fausses notifs Discord",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 60000,
+      "stack": "intensity",
+      "description": "Des sons de ping Discord (et d'appel entrant) se jouent à intervalles aléatoires."
+    },
+    {
+      "id": "volume_yoyo",
+      "name": "Volume yo-yo",
+      "category": "audio",
+      "intensity": "heavy",
+      "durationMs": 45000,
+      "stack": "refresh",
+      "description": "Le volume de l'application/système monte et descend en permanence."
+    },
+    {
+      "id": "ghost_steps",
+      "name": "Bruits de pas fantômes",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 50000,
+      "stack": "intensity",
+      "description": "Des bruits de pas réalistes gauche/droite créent la paranoïa."
+    },
+    {
+      "id": "mlg_horn",
+      "name": "Klaxon MLG",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Un gros coup de klaxon retentit toutes les 15 secondes."
+    },
+    {
+      "id": "low_battery_beep",
+      "name": "Bip de batterie faible",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 60000,
+      "stack": "intensity",
+      "description": "Un bip agaçant de détecteur de fumée retentit toutes les 8 secondes."
+    },
+    {
+      "id": "mock_laugh",
+      "name": "Rire moqueur",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 50000,
+      "stack": "intensity",
+      "description": "Un rire de dessin animé éclate dès que tu bouges vite la souris."
+    },
+    {
+      "id": "mosquito",
+      "name": "Moustique à l'oreille",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Un bourdonnement de moustique passe de l'oreille gauche à l'oreille droite."
+    },
+    {
+      "id": "usb_unplug",
+      "name": "Fausse déconnexion USB",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 50000,
+      "stack": "intensity",
+      "description": "Le son de périphérique USB débranché se joue toutes les 10 secondes."
+    },
+    {
+      "id": "alarm_siren",
+      "name": "Sirène d'alarme",
+      "category": "audio",
+      "intensity": "heavy",
+      "durationMs": 30000,
+      "stack": "refresh",
+      "description": "Une alarme de bunker résonne en fond pendant 30 secondes."
+    },
+    {
+      "id": "full_mute",
+      "name": "Sourdine totale",
+      "category": "audio",
+      "intensity": "heavy",
+      "durationMs": 40000,
+      "stack": "refresh",
+      "description": "Le son du système est coupé (mute) temporairement."
+    },
+    {
+      "id": "bad_flute",
+      "name": "Flûte ratée",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 50000,
+      "stack": "refresh",
+      "description": "Une reprise catastrophique à la flûte à bec joue en fond."
+    },
+    {
+      "id": "loud_keyboard",
+      "name": "Clavier mécanique géant",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 50000,
+      "stack": "refresh",
+      "description": "Chaque frappe de touche déclenche un bruit assourdissant de machine à écrire."
+    },
+    {
+      "id": "commentator",
+      "name": "Voix de commentateur",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Des commentaires stressants générés en TTS te pressent de te dépêcher."
+    },
+    {
+      "id": "bomb_tick",
+      "name": "Compte à rebours stressant",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "refresh",
+      "description": "Un tic-tac de bombe qui accélère joue en continu."
+    },
+    {
+      "id": "glass_break",
+      "name": "Bruit de verre brisé",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Un bruit soudain de vitre cassée retentit aléatoirement."
+    },
+    {
+      "id": "door_knock",
+      "name": "Toque à la porte",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 60000,
+      "stack": "intensity",
+      "description": "Un bruit de quelqu'un qui frappe à une porte en bois (en stéréo)."
+    },
+    {
+      "id": "baby_cry",
+      "name": "Bébé qui pleure",
+      "category": "audio",
+      "intensity": "heavy",
+      "durationMs": 35000,
+      "stack": "refresh",
+      "description": "Des pleurs de bébé en boucle mettent tes nerfs à rude épreuve."
+    },
+    {
+      "id": "alarm_clock",
+      "name": "Sonnerie de réveil",
+      "category": "audio",
+      "intensity": "heavy",
+      "durationMs": 30000,
+      "stack": "refresh",
+      "description": "Une sonnerie stridente de réveil matin sonne par intermittence."
+    },
+    {
+      "id": "angry_ducks",
+      "name": "Bruits de canards en furie",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Une dizaine de canards caquettent en stéréo autour de toi."
+    },
+    {
+      "id": "mic_static",
+      "name": "Grésillement micro",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "refresh",
+      "description": "Un bruit blanc/grésillement radio perturbe l'écoute."
+    },
+    {
+      "id": "slow_clap",
+      "name": "Applaudissements sarcastiques",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 50000,
+      "stack": "intensity",
+      "description": "Une foule applaudit lentement toutes les 12 secondes."
+    },
+    {
+      "id": "ref_whistle",
+      "name": "Sifflet d'arbitre",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Un coup de sifflet strident retentit à des moments imprévisibles."
+    },
+    {
+      "id": "wrong_count",
+      "name": "Voix qui compte faux",
+      "category": "audio",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "refresh",
+      "description": "Une voix lit des chiffres aléatoires à haute voix pour casser ta concentration."
+    },
+    {
+      "id": "rotate_180",
+      "name": "Écran retourné 180°",
+      "category": "system",
+      "intensity": "heavy",
+      "durationMs": 45000,
+      "stack": "toggle",
+      "description": "Pivote l'affichage système à 180° (2x remet l'écran à l'endroit ; fallback overlay)."
+    },
+    {
+      "id": "rotate_90_right",
+      "name": "Rotation 90° droite",
+      "category": "system",
+      "intensity": "heavy",
+      "durationMs": 35000,
+      "stack": "intensity",
+      "description": "Pivote l'affichage de 90° vers la droite (fallback overlay)."
+    },
+    {
+      "id": "rotate_90_left",
+      "name": "Rotation 90° gauche",
+      "category": "system",
+      "intensity": "heavy",
+      "durationMs": 35000,
+      "stack": "intensity",
+      "description": "Pivote l'affichage de 90° vers la gauche (fallback overlay)."
+    },
+    {
+      "id": "brightness_min",
+      "name": "Luminosité minimale",
+      "category": "system",
+      "intensity": "heavy",
+      "durationMs": 40000,
+      "stack": "refresh",
+      "description": "Baisse la luminosité de l'écran à 15% (fallback filtre sombre)."
+    },
+    {
+      "id": "brightness_max",
+      "name": "Luminosité maximale",
+      "category": "system",
+      "intensity": "medium",
+      "durationMs": 40000,
+      "stack": "refresh",
+      "description": "Pousse la luminosité à 100% avec léger filtre lumineux."
+    },
+    {
+      "id": "grayscale",
+      "name": "Mode Niveaux de gris",
+      "category": "system",
+      "intensity": "medium",
+      "durationMs": 60000,
+      "stack": "refresh",
+      "description": "Passe tout l'écran en noir et blanc (filtre système ou overlay)."
+    },
+    {
+      "id": "fake_explorer_restart",
+      "name": "Faux redémarrage explorateur",
+      "category": "system",
+      "intensity": "heavy",
+      "durationMs": 15000,
+      "stack": "refresh",
+      "description": "Cache brièvement les éléments visuels puis les rétablit (sans fermer les jeux)."
+    },
+    {
+      "id": "os_notify_spam",
+      "name": "Notification système spam",
+      "category": "system",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "intensity",
+      "description": "Envoie une vraie notification OS toutes les 7 secondes avec des messages trolls."
+    },
+    {
+      "id": "troll_wallpaper",
+      "name": "Fond d'écran troll temporaire",
+      "category": "system",
+      "intensity": "medium",
+      "durationMs": 60000,
+      "stack": "refresh",
+      "description": "Change temporairement le fond d'écran puis restaure l'original (ou affiche en fenêtre)."
+    },
+    {
+      "id": "contrast_sat",
+      "name": "Contraste saturé",
+      "category": "system",
+      "intensity": "medium",
+      "durationMs": 50000,
+      "stack": "refresh",
+      "description": "Augmente drastiquement le contraste et la saturation des couleurs."
+    },
+    {
+      "id": "colorblind",
+      "name": "Mode daltonien forcé",
+      "category": "system",
+      "intensity": "medium",
+      "durationMs": 50000,
+      "stack": "refresh",
+      "description": "Applique un filtre de simulation daltonienne sur l'écran."
+    },
+    {
+      "id": "fps_30",
+      "name": "Brider à 30 FPS (visuel)",
+      "category": "system",
+      "intensity": "heavy",
+      "durationMs": 40000,
+      "stack": "refresh",
+      "description": "Simule un saccadement / framerate réduit via rafraîchissement saccadé."
+    },
+    {
+      "id": "clipboard_troll",
+      "name": "Presse-papiers troll",
+      "category": "system",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "refresh",
+      "description": "Remplace temporairement le presse-papiers par « COIN COIN »."
+    },
+    {
+      "id": "night_extreme",
+      "name": "Mode Nuit extrême",
+      "category": "system",
+      "intensity": "medium",
+      "durationMs": 50000,
+      "stack": "refresh",
+      "description": "Applique un filtre orange/rouge ultra intense (lumière bleue à 0%)."
+    },
+    {
+      "id": "wandering_window",
+      "name": "Fenêtre baladeuse",
+      "category": "system",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "refresh",
+      "description": "La fenêtre de l'app Battle Royale se déplace toute seule et rebondit sur ton écran."
+    },
+    {
+      "id": "battery_alert",
+      "name": "Alerte batterie critique",
+      "category": "system",
+      "intensity": "medium",
+      "durationMs": 40000,
+      "stack": "intensity",
+      "description": "Affiche une fausse alerte système « Batterie à 2% - Extinction imminente »."
+    },
+    {
+      "id": "mini_screen",
+      "name": "Mini-écran",
+      "category": "system",
+      "intensity": "heavy",
+      "durationMs": 35000,
+      "stack": "refresh",
+      "description": "Encadre l'écran de grosses bandes noires réduisant la zone visible de 40%."
+    },
+    {
+      "id": "eco_mode",
+      "name": "Mode Éco forcé",
+      "category": "system",
+      "intensity": "medium",
+      "durationMs": 45000,
+      "stack": "refresh",
+      "description": "Réduit la luminosité et ajoute un message « Mode Économie Extrême »."
+    },
+    {
+      "id": "screen_off_pulse",
+      "name": "Écran qui s'éteint 2s",
+      "category": "system",
+      "intensity": "heavy",
+      "durationMs": 35000,
+      "stack": "intensity",
+      "description": "Toutes les 10 secondes, l'écran devient tout noir pendant 1,5 seconde."
+    },
+    {
+      "id": "os_invert_combo",
+      "name": "Inversion complète OS",
+      "category": "system",
+      "intensity": "heavy",
+      "durationMs": 40000,
+      "stack": "toggle",
+      "description": "Combine couleurs inversées + axe X souris inversé (2x annule tout)."
+    }
+  ]
+}

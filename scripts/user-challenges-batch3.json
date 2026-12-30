@@ -1,0 +1,40 @@
+{
+  "minellion": {
+    "easy": [
+      "Premier forage : Terminer un Dig complet (7 questions) en mode Today's Dig ou Unlimited sans aucun timeout.",
+      "Descente honorable : Atteindre au moins 60 blocs de profondeur sur un seul Dig.",
+      "Réponse rare : Trouver au moins 1 réponse Rare (ou supérieure) au cours d'un Dig.",
+      "Zéro réponse basique : Faire un Dig complet en évitant d'avoir plus de 2 réponses de rang Basic.",
+      "Échauffement Potato Party : Rejoindre une salle publique Potato Party et survivre au moins 3 tours sans exploser.",
+      "Vitesse éclair : Répondre à toutes les questions d'un Dig en moins de 10 secondes par question.",
+      "Archive express : Terminer un Past Dig au hasard avec au moins 50 blocs de profondeur.",
+      "Spécialiste : Répondre correctement aux 7 questions d'un Dig sans jamais se faire rejeter une réponse (7/7 du premier coup).",
+      "Chasseur de profondeur : Faire un Dig où une seule de tes réponses te fait creuser au moins 15 blocs.",
+      "Culture rapide : Cumuler 100 blocs de profondeur au total sur 2 Digs (Unlimited ou Past Digs)."
+    ],
+    "medium": [
+      "Objectif Bedrock : Atteindre la Bedrock (128 blocs) sur un Dig (Today's Dig, Unlimited ou Past Digs).",
+      "Série de forage : Terminer 4 Digs consécutifs en Unlimited avec au moins 70 blocs de profondeur sur chacun.",
+      "Coup de génie : Trouver une réponse One in a Minellion (30 blocs d'un coup) sur n'importe quel Dig.",
+      "Podium Potato Party : Atteindre le Top 3 d'une partie publique en mode Potato Party.",
+      "Marathon souterrain : Cumuler 400 blocs de profondeur au total sur plusieurs Digs en Unlimited / Past Digs.",
+      "Régularité : Enchaîner 3 réponses rares (ou mieux) d'affilée au cours d'un même Dig.",
+      "Survie Potato Party : Gagner au moins 1 cœur bonus (via l'XP des réponses rares) dans une partie de Potato Party et tenir 8 tours.",
+      "Sans faute profond : Faire un Dig complet à 100+ blocs sans aucune réponse de rang Basic et sans timeout.",
+      "Double 100 : Atteindre au moins 100 blocs de profondeur sur 2 Digs différents en Unlimited.",
+      "Encyclopédie : Terminer 5 Digs différents (sans aucun timeout) en cumulant au moins 350 blocs."
+    ],
+    "hard": [
+      "Double Bedrock : Atteindre la Bedrock (128 blocs) sur 2 Digs différents (Unlimited ou Past Digs).",
+      "Victoire Potato Party : Gagner une partie publique (dernier survivant) en mode Potato Party.",
+      "Chasseur de Minellion : Trouver 2 réponses \"One in a Minellion\" (30 blocs) au cours de ta session.",
+      "Forage parfait : Atteindre la Bedrock (128 blocs) en répondant à chaque question en moins de 10 secondes.",
+      "Expédition abyssale : Cumuler 750 blocs de profondeur au total sur tes Digs en Unlimited / Past Digs.",
+      "Série Bedrock Express : Enchaîner 3 Digs d'affilée à 110+ blocs chacun.",
+      "Roi de la Potato Party : Finir dans le Top 2 de deux parties publiques de Potato Party (ou gagner 1 partie sans perdre de cœur).",
+      "Full Rare : Terminer un Dig complet de 7 questions en obtenant uniquement des réponses Rares ou supérieures (0 Basic, 0 Common).",
+      "Bedrock sans erreur : Atteindre la Bedrock (128 blocs) avec 7/7 réponses acceptées du premier coup (zéro réponse rejetée).",
+      "Grand Maître Minecraft : Réussir 1 Bedrock (128 blocs) en Unlimited ET atteindre le Top 3 en Potato Party."
+    ]
+  }
+}
