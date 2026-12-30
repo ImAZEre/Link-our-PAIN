@@ -51,7 +51,7 @@
         <article class="panel">
           <h2>Rejoindre</h2>
           <label>Pseudo <input id="join-name" maxlength="18" /></label>
-          <label>IP:port de l'hôte <input id="join-address" placeholder="192.168.1.20:27182" /></label>
+          <label>Code salon ou IP:port <input id="join-address" placeholder="PAIN-XXXX-XXXX" autocomplete="off" spellcheck="false" /></label>
           <button id="btn-join" class="btn accent">Rejoindre</button>
         </article>
       </div>
@@ -64,10 +64,12 @@
           <h1 id="lobby-title">En attente des joueurs</h1>
         </div>
         <div class="room-card">
-          <div><span>IP</span><strong id="room-ip">—</strong></div>
           <div><span>Code</span><strong id="room-code">—</strong></div>
+          <button id="btn-copy-code" class="btn ghost">Copier</button>
+          <div><span>IP</span><strong id="room-ip">—</strong></div>
         </div>
       </div>
+      <div id="room-alternates" class="muted room-alternates"></div>
       <div id="lobby-players" class="player-grid"></div>
       <div class="row">
         <button id="btn-leave" class="btn ghost">Quitter</button>

@@ -6,21 +6,32 @@ const { GameEngine } = require('./game-engine');
 const { DEFAULT_PORT, TICK_MS } = require('../shared/constants');
 const { uid } = require('../shared/format');
 
-function lanAddresses() {
-  const nets = os.networkInterfaces();
-  const out = [];
-  for (const entries of Object.values(nets)) {
-    for (const net of entries || []) {
-      if (net.family === 'IPv4' && !net.internal) out.push(net.address);
-    }
-  }
-  return out;
+const { encodeRoomCode } = require('../shared/room-code');
+
+const VIRTUAL_IFACE = /^(docker|br-|veth|virbr|vmnet|vboxnet|lxc|lxd|podman|cni|flannel|zt|tun|utun|wg)|vethernet|virtualbox|vmware|wsl|loopback/i;
+
+function addressRank(name, ip) {
+  if (VIRTUAL_IFACE.test(name)) return 9;
+  if (/tailscale/i.test(name) || /^100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7])\./.test(ip)) return 5;
+  if (ip.startsWith('169.254.')) return 8;
+  if (ip.startsWith('192.168.')) return 0;
+  if (ip.startsWith('10.')) return 1;
+  if (/^172\.(1[6-9]|2\d|3[01])\./.test(ip)) return 2;
+  return 3;
 }
 
-function roomCode(port) {
-  const ip = lanAddresses()[0] || '127.0.0.1';
-  const last = ip.split('.').slice(-2).join('');
-  return `PAIN-${last}${String(port).slice(-2)}`;
+function lanAddresses() {
+  const out = [];
+  for (const [name, entries] of Object.entries(os.networkInterfaces())) {
+    for (const net of entries || []) {
+      if (net.family === 'IPv4' && !net.internal) out.push({ ip: net.address, rank: addressRank(name, net.address) });
+    }
+  }
+  return out.sort((a, b) => a.rank - b.rank).map((e) => e.ip);
+}
+
+function roomCode(port, ip = lanAddresses()[0] || '127.0.0.1') {
+  return encodeRoomCode(ip, port);
 }
 
 class GameServer {
@@ -34,7 +45,7 @@ class GameServer {
 
   start() {
     return new Promise((resolve, reject) => {
-      this.wss = new WebSocketServer({ port: this.port, host: '0.0.0.0' });
+      this.wss = new WebSocketServer({ port: this.port, host: '0.0.0.0', maxPayload: 64 * 1024 });
       this.wss.on('listening', () => {
         this.tickTimer = setInterval(() => this.onTick(), TICK_MS);
         resolve(this.info());
@@ -45,12 +56,19 @@ class GameServer {
   }
 
   info() {
-    return {
-      port: this.port,
-      addresses: lanAddresses(),
-      roomCode: roomCode(this.port),
-      urlHint: `${lanAddresses()[0] || '127.0.0.1'}:${this.port}`
-    };
+    if (!this.cachedInfo) {
+      const addresses = lanAddresses();
+      const ip = addresses[0] || '127.0.0.1';
+      const codes = (addresses.length ? addresses : [ip]).map((a) => ({ address: `${a}:${this.port}`, code: roomCode(this.port, a) }));
+      this.cachedInfo = {
+        port: this.port,
+        addresses,
+        roomCode: codes[0].code,
+        rooms: codes,
+        urlHint: `${ip}:${this.port}`
+      };
+    }
+    return this.cachedInfo;
   }
 
   stop() {
@@ -69,6 +87,7 @@ class GameServer {
     this.clients.set(socket, client);
     socket.on('message', (raw) => this.onMessage(socket, raw));
     socket.on('close', () => this.onClose(socket));
+    socket.on('error', () => socket.terminate());
     this.send(socket, { type: 'hello', playerId: client.id, server: this.info() });
   }
 
@@ -100,9 +119,12 @@ class GameServer {
   handle(client, msg) {
     switch (msg.type) {
       case 'join': {
+        if (msg.code && !this.info().rooms.some((r) => r.code === msg.code)) {
+          throw new Error('Ce code ne correspond plus à ce salon.');
+        }
         client.name = msg.name;
+        this.engine.addPlayer({ id: client.id, name: msg.name, ownedGames: Array.isArray(msg.ownedGames) ? msg.ownedGames : [] });
         client.joined = true;
-        this.engine.addPlayer({ id: client.id, name: msg.name, ownedGames: msg.ownedGames || [] });
         this.broadcastState();
         break;
       }
@@ -171,9 +193,14 @@ class GameServer {
   }
 
   onTick() {
-    if (this.engine.phase !== 'playing') return;
+    if (this.engine.phase !== 'playing') {
+      this.lastTick = null;
+      return;
+    }
     const before = this.engine.pendingRewards.length;
-    this.engine.tick(Date.now());
+    const now = Date.now();
+    this.engine.tick(now, this.lastTick ? now - this.lastTick : TICK_MS);
+    this.lastTick = now;
     this.broadcastState();
     if (this.engine.pendingRewards.length !== before) this.broadcastState();
   }

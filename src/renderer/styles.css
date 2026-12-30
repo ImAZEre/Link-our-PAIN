@@ -132,3 +132,14 @@ input {
 @media (max-width: 1200px) {
   .game-layout, .home-grid, .board, .timers { grid-template-columns: 1fr; }
 }
+
+.room-card { align-items: center; }
+.room-card strong { user-select: all; }
+.room-alternates { margin: 0 0 14px; text-align: right; user-select: text; }
+.choice.selected { border-color: var(--easy); box-shadow: 0 0 0 1px var(--easy); }
+.modal-card { max-height: 90vh; overflow-y: auto; }
+
+.lobby-head { flex-wrap: wrap; gap: 16px; }
+.room-card { flex-wrap: wrap; }
+.room-card strong { white-space: nowrap; }
+#room-code { color: #39ffb6; letter-spacing: 0.04em; }

@@ -2,36 +2,37 @@
 
 const { spawn } = require('child_process');
 const { shell } = require('electron');
+const { which } = require('../malus/proc');
 
-function openUrl(url) {
-  return shell.openExternal(url);
+async function openUrl(url) {
+  try {
+    await shell.openExternal(url);
+    return true;
+  } catch {
+    return false;
+  }
 }
 
-function launchSteam(appId) {
+function spawnDetached(cmd, args = []) {
+  return new Promise((resolve) => {
+    const child = spawn(cmd, args, { detached: true, stdio: 'ignore' });
+    child.once('error', () => resolve(false));
+    child.once('spawn', () => { child.unref(); resolve(true); });
+  });
+}
+
+async function launchSteam(appId) {
   const uri = `steam://rungameid/${appId}`;
-  if (process.platform === 'linux') {
-    try {
-      spawn('xdg-open', [uri], { detached: true, stdio: 'ignore' }).unref();
-      return true;
-    } catch {
-      return openUrl(uri);
-    }
-  }
+  if (process.platform === 'linux' && which('xdg-open') && await spawnDetached('xdg-open', [uri])) return true;
   return openUrl(uri);
 }
 
-function launchMinecraft() {
-  const candidates = process.platform === 'win32'
-    ? ['minecraft://', 'prismlauncher://']
-    : ['prismlauncher', 'minecraft-launcher', 'multimc'];
-  if (process.platform !== 'win32') {
-    for (const cmd of candidates) {
-      try {
-        spawn(cmd, [], { detached: true, stdio: 'ignore' }).unref();
-        return true;
-      } catch {
-        // try next
-      }
+async function launchMinecraft() {
+  if (process.platform === 'win32') {
+    if (await openUrl('minecraft://')) return true;
+  } else {
+    for (const cmd of ['prismlauncher', 'minecraft-launcher', 'multimc']) {
+      if (which(cmd) && await spawnDetached(cmd)) return true;
     }
   }
   return openUrl('https://www.minecraft.net/');

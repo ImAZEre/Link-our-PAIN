@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "note": "Catalogue utilisateur : 100 malus. Moyen = medium, Difficile = heavy. stack toggle = 2x annule.",
+  "note": "Catalogue utilisateur : 98 malus. Moyen = medium, Difficile = heavy. stack toggle = 2x annule.",
   "malus": [
     {
       "id": "duck_walk",
@@ -381,15 +381,6 @@
       "description": "Le curseur est doucement attiré vers le coin supérieur gauche en continu."
     },
     {
-      "id": "force_double_click",
-      "name": "Double-clic forcé",
-      "category": "input",
-      "intensity": "medium",
-      "durationMs": 40000,
-      "stack": "refresh",
-      "description": "Chaque clic gauche déclenche un double-clic automatique."
-    },
-    {
       "id": "crazy_wheel",
       "name": "Molette folle",
       "category": "input",
@@ -406,15 +397,6 @@
       "durationMs": 35000,
       "stack": "intensity",
       "description": "Toutes les 8 secondes, la souris se fige pendant 1,5 seconde."
-    },
-    {
-      "id": "space_capricious",
-      "name": "Clavier capricieux (Espace)",
-      "category": "input",
-      "intensity": "heavy",
-      "durationMs": 35000,
-      "stack": "refresh",
-      "description": "La touche Espace a 30% de chance de ne pas s'activer ou de s'activer deux fois."
     },
     {
       "id": "caps_chaos",

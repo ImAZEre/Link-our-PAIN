@@ -1,0 +1,63 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-22.04
+            target: --linux
+          - os: windows-latest
+            target: --win
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Check Windows helper
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          Add-Type -TypeDefinition ([System.IO.File]::ReadAllText("$PWD\src\malus\win-helper.cs"))
+          $out = @('1 pos', '2 getvol', '3 transform 1 1 0', '4 restore') | powershell -NoProfile -ExecutionPolicy Bypass -File src\malus\win-helper.ps1
+          $out | Write-Host
+          if ($out -notcontains 'ready' -or $out -notcontains '4 ok') { throw 'Windows helper failed' }
+      - run: npx electron-builder ${{ matrix.target }} --publish never
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.os }}
+          if-no-files-found: error
+          path: |
+            dist/*.AppImage
+            dist/*.deb
+            dist/*.exe
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/* --title "Link our PAIN $GITHUB_REF_NAME" --notes-file .github/RELEASE_NOTES.md --verify-tag

@@ -1,0 +1,332 @@
+[
+  {
+    "name": "quack1",
+    "maxSeconds": 1,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Duck Quack",
+    "author": "Owen_Garcia",
+    "source": "https://freesound.org/people/Owen_Garcia/sounds/719111/",
+    "url": "https://cdn.freesound.org/previews/719/719111_11244040-hq.mp3"
+  },
+  {
+    "name": "quack2",
+    "maxSeconds": 1,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "quack.wav",
+    "author": "Reitanna",
+    "source": "https://freesound.org/people/Reitanna/sounds/242664/",
+    "url": "https://cdn.freesound.org/previews/242/242664_950925-hq.mp3"
+  },
+  {
+    "name": "quack3",
+    "maxSeconds": 1,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Duck Quacking Twice",
+    "author": "Owen_Garcia",
+    "source": "https://freesound.org/people/Owen_Garcia/sounds/719109/",
+    "url": "https://cdn.freesound.org/previews/719/719109_11244040-hq.mp3"
+  },
+  {
+    "name": "ducks",
+    "maxSeconds": 15,
+    "kind": "loop",
+    "license": "CC0 1.0",
+    "title": "Ducks",
+    "author": "Zandtekenaar",
+    "source": "https://freesound.org/people/Zandtekenaar/sounds/416519/",
+    "url": "https://cdn.freesound.org/previews/416/416519_2991517-hq.mp3"
+  },
+  {
+    "name": "fly",
+    "maxSeconds": 6.5,
+    "kind": "loop",
+    "license": "CC0 1.0",
+    "title": "insect_bee_fly_buzz.wav",
+    "author": "bajko",
+    "source": "https://freesound.org/people/bajko/sounds/328398/",
+    "url": "https://cdn.freesound.org/previews/328/328398_2341984-hq.mp3"
+  },
+  {
+    "name": "mosquito",
+    "maxSeconds": 12,
+    "kind": "loop",
+    "license": "CC0 1.0",
+    "title": "Single Mosquito Buzz",
+    "author": "scottjodoin",
+    "source": "https://freesound.org/people/scottjodoin/sounds/435650/",
+    "url": "https://cdn.freesound.org/previews/435/435650_3998965-hq.mp3"
+  },
+  {
+    "name": "fuse",
+    "maxSeconds": 1.8,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "fuse2.wav",
+    "author": "j1987",
+    "source": "https://freesound.org/people/j1987/sounds/140715/",
+    "url": "https://cdn.freesound.org/previews/140/140715_367313-hq.mp3"
+  },
+  {
+    "name": "elevator",
+    "maxSeconds": 27,
+    "kind": "loop",
+    "license": "CC0 1.0",
+    "title": "Short Elevator Music Loop",
+    "author": "BlondPanda",
+    "source": "https://freesound.org/people/BlondPanda/sounds/659889/",
+    "url": "https://cdn.freesound.org/previews/659/659889_8927049-hq.mp3"
+  },
+  {
+    "name": "steps",
+    "maxSeconds": 6,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "R22-31-Footsteps Wood Floor with Creaks.wav",
+    "author": "craigsmith",
+    "source": "https://freesound.org/people/craigsmith/sounds/480670/",
+    "url": "https://cdn.freesound.org/previews/480/480670_2524442-hq.mp3"
+  },
+  {
+    "name": "horn",
+    "maxSeconds": 1.6,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Airhorn",
+    "author": "jacksonacademyashmore",
+    "source": "https://freesound.org/people/jacksonacademyashmore/sounds/414208/",
+    "url": "https://cdn.freesound.org/previews/414/414208_6938106-hq.mp3"
+  },
+  {
+    "name": "laugh1",
+    "maxSeconds": 3.5,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Laugh  (2)",
+    "author": "DRFX",
+    "source": "https://freesound.org/people/DRFX/sounds/398046/",
+    "url": "https://cdn.freesound.org/previews/398/398046_5106192-hq.mp3"
+  },
+  {
+    "name": "laugh2",
+    "maxSeconds": 1.5,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Chipmunk Laugh.mp3",
+    "author": "se2001",
+    "source": "https://freesound.org/people/se2001/sounds/463817/",
+    "url": "https://cdn.freesound.org/previews/463/463817_8472935-hq.mp3"
+  },
+  {
+    "name": "siren",
+    "maxSeconds": 15,
+    "kind": "loop",
+    "license": "CC0 1.0",
+    "title": "Alarm, Air Raid Siren, Test, Devonport, Sony PCM M-10.wav",
+    "author": "audiojacked",
+    "source": "https://freesound.org/people/audiojacked/sounds/336640/",
+    "url": "https://cdn.freesound.org/previews/336/336640_3281519-hq.mp3"
+  },
+  {
+    "name": "flute",
+    "maxSeconds": 20,
+    "kind": "loop",
+    "license": "CC0 1.0",
+    "title": "Improvisation with Sopranino recorder.wav",
+    "author": "piermic",
+    "source": "https://freesound.org/people/piermic/sounds/324085/",
+    "url": "https://cdn.freesound.org/previews/324/324085_3874114-hq.mp3"
+  },
+  {
+    "name": "key1",
+    "maxSeconds": 0.3,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Typewriter - single key - type 1.wav",
+    "author": "yottasounds",
+    "source": "https://freesound.org/people/yottasounds/sounds/380138/",
+    "url": "https://cdn.freesound.org/previews/380/380138_3249786-hq.mp3"
+  },
+  {
+    "name": "key2",
+    "maxSeconds": 0.3,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "typewriter.wav",
+    "author": "BMacZero",
+    "source": "https://freesound.org/people/BMacZero/sounds/160678/",
+    "url": "https://cdn.freesound.org/previews/160/160678_1554918-hq.mp3"
+  },
+  {
+    "name": "key3",
+    "maxSeconds": 0.3,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Typewriter snippet 02",
+    "author": "cabled_mess",
+    "source": "https://freesound.org/people/cabled_mess/sounds/360602/",
+    "url": "https://cdn.freesound.org/previews/360/360602_5450487-hq.mp3"
+  },
+  {
+    "name": "glass1",
+    "maxSeconds": 2,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Glass Break",
+    "author": "avrahamy",
+    "source": "https://freesound.org/people/avrahamy/sounds/141563/",
+    "url": "https://cdn.freesound.org/previews/141/141563_1422573-hq.mp3"
+  },
+  {
+    "name": "glass2",
+    "maxSeconds": 3,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Glass Shattering and Falling",
+    "author": "221Beimesche",
+    "source": "https://freesound.org/people/221Beimesche/sounds/336425/",
+    "url": "https://cdn.freesound.org/previews/336/336425_4663534-hq.mp3"
+  },
+  {
+    "name": "knock1",
+    "maxSeconds": 2.2,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "door_knock.wav",
+    "author": "wjtaylor",
+    "source": "https://freesound.org/people/wjtaylor/sounds/268500/",
+    "url": "https://cdn.freesound.org/previews/268/268500_4989900-hq.mp3"
+  },
+  {
+    "name": "knock2",
+    "maxSeconds": 2,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "door knock",
+    "author": "SubwaySandwitch420",
+    "source": "https://freesound.org/people/SubwaySandwitch420/sounds/540770/",
+    "url": "https://cdn.freesound.org/previews/540/540770_10953720-hq.mp3"
+  },
+  {
+    "name": "baby",
+    "maxSeconds": 12,
+    "kind": "loop",
+    "license": "CC0 1.0",
+    "title": "Baby Cry.wav",
+    "author": "deleted_user_2104797",
+    "source": "https://freesound.org/people/deleted_user_2104797/sounds/346663/",
+    "url": "https://cdn.freesound.org/previews/346/346663_2104797-hq.mp3"
+  },
+  {
+    "name": "alarm",
+    "maxSeconds": 4,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "alarm clock.aif",
+    "author": "hookhead",
+    "source": "https://freesound.org/people/hookhead/sounds/13613/",
+    "url": "https://cdn.freesound.org/previews/13/13613_32468-hq.mp3"
+  },
+  {
+    "name": "static",
+    "maxSeconds": 10,
+    "kind": "loop",
+    "license": "CC0 1.0",
+    "title": "Static.wav",
+    "author": "Jace",
+    "source": "https://freesound.org/people/Jace/sounds/17804/",
+    "url": "https://cdn.freesound.org/previews/17/17804_60285-hq.mp3"
+  },
+  {
+    "name": "clap",
+    "maxSeconds": 6,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Light, slow uncomfortable clapping",
+    "author": "TurboFool",
+    "source": "https://freesound.org/people/TurboFool/sounds/561020/",
+    "url": "https://cdn.freesound.org/previews/561/561020_9160390-hq.mp3"
+  },
+  {
+    "name": "whistle",
+    "maxSeconds": 0.8,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Referee whistle sound.wav",
+    "author": "Rosa-Orenes256",
+    "source": "https://freesound.org/people/Rosa-Orenes256/sounds/538422/",
+    "url": "https://cdn.freesound.org/previews/538/538422_11966684-hq.mp3"
+  },
+  {
+    "name": "tinnitus",
+    "maxSeconds": 8,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Tinnitus",
+    "author": "Klangkobold",
+    "source": "https://freesound.org/people/Klangkobold/sounds/455304/",
+    "url": "https://cdn.freesound.org/previews/455/455304_6229882-hq.mp3"
+  },
+  {
+    "name": "ring",
+    "maxSeconds": 4,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Cell Ringtone",
+    "author": "fennelliott",
+    "source": "https://freesound.org/people/fennelliott/sounds/379416/",
+    "url": "https://cdn.freesound.org/previews/379/379416_6207707-hq.mp3"
+  },
+  {
+    "name": "ping",
+    "maxSeconds": 1,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Message Receive",
+    "author": "Froey_",
+    "source": "https://freesound.org/people/Froey_/sounds/760369/",
+    "url": "https://cdn.freesound.org/previews/760/760369_8331855-hq.mp3"
+  },
+  {
+    "name": "tick",
+    "maxSeconds": 0.3,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "clock-tick-01.flac",
+    "author": "pbimal",
+    "source": "https://freesound.org/people/pbimal/sounds/534094/",
+    "url": "https://cdn.freesound.org/previews/534/534094_11830391-hq.mp3"
+  },
+  {
+    "name": "chirp",
+    "maxSeconds": 1.2,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Smoke Detector Chirp 2",
+    "author": "Bloofrzo",
+    "source": "https://freesound.org/people/Bloofrzo/sounds/819807/",
+    "url": "https://cdn.freesound.org/previews/819/819807_16739153-hq.mp3"
+  },
+  {
+    "name": "boom",
+    "maxSeconds": 3,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Explosion",
+    "author": "qubodup",
+    "source": "https://freesound.org/people/qubodup/sounds/182429/",
+    "url": "https://cdn.freesound.org/previews/182/182429_71257-hq.mp3"
+  },
+  {
+    "name": "pop",
+    "maxSeconds": 0.4,
+    "kind": "hit",
+    "license": "CC0 1.0",
+    "title": "Plop!",
+    "author": "Breviceps",
+    "source": "https://freesound.org/people/Breviceps/sounds/447910/",
+    "url": "https://cdn.freesound.org/previews/447/447910_9159316-hq.mp3"
+  }
+]

@@ -48,10 +48,8 @@ const rows = [
   ['snail_mouse', 'Souris escargot', 'input', 'medium', 40, 'refresh', 'La sensibilité de la souris est fortement réduite.'],
   ['hyper_mouse', 'Souris hyperactive', 'input', 'heavy', 35, 'refresh', 'La sensibilité de la souris est multipliée par 3.'],
   ['corner_magnet', 'Aimant de bordure', 'input', 'heavy', 40, 'refresh', 'Le curseur est doucement attiré vers le coin supérieur gauche en continu.'],
-  ['force_double_click', 'Double-clic forcé', 'input', 'medium', 40, 'refresh', 'Chaque clic gauche déclenche un double-clic automatique.'],
   ['crazy_wheel', 'Molette folle', 'input', 'medium', 45, 'intensity', 'La molette de la souris défile aléatoirement vers le haut ou le bas toutes les 6s.'],
   ['cursor_freeze', 'Pause forcée du curseur', 'input', 'heavy', 35, 'intensity', 'Toutes les 8 secondes, la souris se fige pendant 1,5 seconde.'],
-  ['space_capricious', 'Clavier capricieux (Espace)', 'input', 'heavy', 35, 'refresh', 'La touche Espace a 30% de chance de ne pas s\'activer ou de s\'activer deux fois.'],
   ['caps_chaos', 'Majuscules forcées', 'input', 'medium', 45, 'refresh', 'Le verrouillage majuscule s\'active et se désactive aléatoirement.'],
   ['cursor_clones', 'Clones de curseur', 'input', 'medium', 45, 'intensity', '8 faux curseurs bougent en miroir autour de ton vrai curseur.'],
   ['mouse_gravity', 'Gravité sur la souris', 'input', 'medium', 45, 'intensity', 'Ton curseur tombe lentement vers le bas de l\'écran si tu ne le remontes pas.'],
@@ -110,8 +108,8 @@ const rows = [
   ['os_invert_combo', 'Inversion complète OS', 'system', 'heavy', 40, 'toggle', 'Combine couleurs inversées + axe X souris inversé (2x annule tout).']
 ];
 
-if (rows.length !== 100) {
-  throw new Error(`Expected 100 malus, got ${rows.length}`);
+if (rows.length !== 98) {
+  throw new Error(`Expected 98 malus, got ${rows.length}`);
 }
 
 const malus = rows.map(([id, name, category, intensity, seconds, stack, description]) => ({
@@ -127,7 +125,7 @@ const malus = rows.map(([id, name, category, intensity, seconds, stack, descript
 const dest = path.join(__dirname, '..', 'src', 'data', 'malus.json');
 fs.writeFileSync(dest, JSON.stringify({
   schemaVersion: 2,
-  note: 'Catalogue utilisateur : 100 malus. Moyen = medium, Difficile = heavy. stack toggle = 2x annule.',
+  note: 'Catalogue utilisateur : 98 malus. Moyen = medium, Difficile = heavy. stack toggle = 2x annule.',
   malus
 }, null, 2) + '\n');
 console.log(`Wrote ${malus.length} malus to ${dest}`);

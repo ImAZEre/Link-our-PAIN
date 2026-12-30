@@ -4,15 +4,19 @@
   "version": "1.0.0",
   "description": "Battle Royale Multi-Jeux — timer de survie, défis et malus entre 2 et 4 joueurs.",
   "main": "src/main/main.js",
-  "author": "ImAZEre",
+  "author": {
+    "name": "ImAZEre",
+    "email": "ImAZEre@users.noreply.github.com"
+  },
   "license": "MIT",
   "scripts": {
     "start": "electron .",
     "dev": "electron .",
-    "test": "node --test tests/*.test.js",
+    "test": "node --test tests/game-engine.test.js tests/room-code.test.js tests/malus.test.js",
     "dist": "electron-builder",
     "dist:linux": "electron-builder --linux",
-    "dist:win": "electron-builder --win"
+    "dist:win": "electron-builder --win",
+    "sounds": "node scripts/fetch-sounds.js"
   },
   "build": {
     "appId": "com.imazere.linkourpain",
@@ -29,13 +33,25 @@
         "AppImage",
         "deb"
       ],
-      "category": "Game"
+      "category": "Game",
+      "maintainer": "ImAZEre <ImAZEre@users.noreply.github.com>",
+      "synopsis": "Battle Royale Multi-Jeux"
     },
     "win": {
       "target": [
         "nsis",
         "portable"
       ]
+    },
+    "artifactName": "LinkOurPAIN-${version}-${os}-${arch}.${ext}",
+    "publish": null,
+    "portable": {
+      "artifactName": "LinkOurPAIN-${version}-win-portable.${ext}"
+    },
+    "nsis": {
+      "artifactName": "LinkOurPAIN-${version}-win-setup.${ext}",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
     }
   },
   "dependencies": {
@@ -44,5 +60,10 @@
   "devDependencies": {
     "electron": "^33.2.1",
     "electron-builder": "^25.1.8"
+  },
+  "homepage": "https://github.com/ImAZEre/Link-our-PAIN",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ImAZEre/Link-our-PAIN.git"
   }
 }

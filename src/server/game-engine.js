@@ -32,6 +32,7 @@ class GameEngine {
     this.pendingRewards = [];
     this.winnerId = null;
     this.usedChallengeIds = new Set();
+    this.replacements = new Map();
     this.startedAt = null;
   }
 
@@ -41,7 +42,7 @@ class GameEngine {
     if (this.players.some((p) => p.id === id)) return this.getPlayer(id);
     const player = {
       id,
-      name: String(name || 'Joueur').slice(0, 18),
+      name: String(name || 'Joueur').replace(/[<>&"']/g, '').slice(0, 18) || 'Joueur',
       ownedGames: this.normalizeOwned(ownedGames),
       timeMs: START_TIME_MS,
       eliminated: false,
@@ -77,6 +78,10 @@ class GameEngine {
       return;
     }
     player.connected = false;
+    if (player.currentTask) {
+      delete this.lockedGames[player.currentTask.gameId];
+      player.currentTask = null;
+    }
     this.pushActivity(`${player.name} s'est déconnecté.`);
   }
 
@@ -88,6 +93,7 @@ class GameEngine {
     this.startedAt = Date.now();
     this.winnerId = null;
     this.usedChallengeIds = new Set();
+    this.replacements = new Map();
     this.lockedGames = {};
     this.pendingValidations = [];
     this.pendingRewards = [];
@@ -103,12 +109,12 @@ class GameEngine {
     this.pushActivity('La Battle Royale commence ! 10:00 pour tout le monde.');
   }
 
-  tick(now = Date.now()) {
+  tick(now = Date.now(), elapsedMs = 250) {
     if (this.phase !== 'playing') return { events: [] };
     const events = [];
     for (const player of this.players) {
       if (player.eliminated) continue;
-      player.timeMs = Math.max(0, player.timeMs - 250);
+      player.timeMs = Math.max(0, player.timeMs - elapsedMs);
       if (player.timeMs <= 0) {
         this.eliminate(player, 'temps écoulé');
         events.push({ type: 'eliminated', playerId: player.id });
@@ -130,6 +136,7 @@ class GameEngine {
     const view = this.boardViewFor(playerId);
     const slot = view[slotIndex];
     if (!slot) throw new Error('Défi introuvable.');
+    if (slot.unavailable) throw new Error('Ce défi n\'est pas disponible.');
     if (this.lockedGames[slot.gameId]) throw new Error('Ce jeu est déjà pris.');
     const now = Date.now();
     player.currentTask = {
@@ -242,6 +249,10 @@ class GameEngine {
     const chosen = reward.drawnMalus.find((m) => m.id === malusId);
     if (!chosen) throw new Error('Malus invalide.');
     const aliveOthers = this.alivePlayers().filter((p) => p.id !== playerId);
+    if (!aliveOthers.length) {
+      this.finishReward(reward);
+      return [];
+    }
     if (!aliveOthers.some((p) => p.id === targetId)) throw new Error('Cible invalide.');
     return this.applyChosenMalus(reward, chosen, targetId);
   }
@@ -276,6 +287,7 @@ class GameEngine {
       pendingValidations: this.pendingValidations.filter((v) => !v.resolved),
       pendingRewards: this.pendingRewards.filter((r) => !forPlayerId || r.playerId === forPlayerId),
       games: this.games,
+      now: Date.now(),
       you: forPlayerId
     };
   }
@@ -287,7 +299,14 @@ class GameEngine {
       if (owns) {
         return { ...slot, boardIndex, replacement: false, lockedBy: this.lockedGames[slot.gameId] || null };
       }
-      const replacement = this.findReplacement(player, slot.difficulty, slot.gameId);
+      // Keep the same replacement while the shared slot stays the same.
+      const key = `${playerId}:${boardIndex}`;
+      let cached = this.replacements.get(key);
+      if (!cached || cached.slot !== slot || (cached.replacement && !this.playerOwns(player, cached.replacement.gameId))) {
+        cached = { slot, replacement: this.findReplacement(player, slot.difficulty, slot.gameId) };
+        this.replacements.set(key, cached);
+      }
+      const { replacement } = cached;
       if (!replacement) {
         return { ...slot, boardIndex, replacement: false, unavailable: true, lockedBy: this.lockedGames[slot.gameId] || null };
       }
@@ -296,6 +315,7 @@ class GameEngine {
         boardIndex,
         replacement: true,
         originalGameId: slot.gameId,
+        originalGameName: this.gameName(slot.gameId),
         lockedBy: this.lockedGames[replacement.gameId] || null
       };
     });
@@ -303,7 +323,12 @@ class GameEngine {
 
   refillBoard(resetAll) {
     if (resetAll || this.board.length !== 3) {
-      this.board = DIFFICULTIES.map((difficulty) => this.makeSlot(difficulty, []));
+      const used = [];
+      this.board = DIFFICULTIES.map((difficulty) => {
+        const slot = this.makeSlot(difficulty, used);
+        used.push(slot.gameId);
+        return slot;
+      });
       return;
     }
     const keptGames = [];
@@ -391,7 +416,7 @@ class GameEngine {
     validation.resolved = true;
     validation.success = true;
     const player = this.getPlayer(validation.playerId);
-    if (!player) return;
+    if (!player || player.eliminated) return;
     this.pushActivity(`Validation confirmée pour ${player.name}.`);
     if (validation.difficulty === 'easy') {
       player.easyCompleted += 1;
@@ -446,6 +471,9 @@ class GameEngine {
       target.activeMalus = target.activeMalus.filter((m) => m.id !== malus.id);
       return { cancelled: true, malus, targetId: target.id, activeMalus: target.activeMalus };
     }
+    if (malus.stack === 'refresh' && existing.length) {
+      target.activeMalus = target.activeMalus.filter((m) => m.id !== malus.id);
+    }
     const instance = {
       instanceId: uid('mal'),
       id: malus.id,
@@ -476,6 +504,8 @@ class GameEngine {
   eliminate(player, reason) {
     if (player.eliminated) return;
     player.eliminated = true;
+    player.activeMalus = [];
+    this.pendingRewards = this.pendingRewards.filter((r) => r.playerId !== player.id);
     player.timeMs = 0;
     if (player.currentTask) {
       delete this.lockedGames[player.currentTask.gameId];
@@ -489,6 +519,8 @@ class GameEngine {
     const alive = this.alivePlayers();
     if (alive.length <= 1) {
       this.phase = 'ended';
+      for (const p of this.players) p.activeMalus = [];
+      this.pendingRewards = [];
       this.winnerId = alive[0]?.id || null;
       if (alive[0]) this.pushActivity(`${alive[0].name} gagne la Battle Royale !`);
       else this.pushActivity('Plus aucun survivant.');

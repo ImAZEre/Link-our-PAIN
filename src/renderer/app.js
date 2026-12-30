@@ -9,10 +9,28 @@ const state = {
   playerId: null,
   server: null,
   game: null,
-  hosting: false
+  hosting: false,
+  joinCode: null,
+  clockOffset: 0,
+  overlayVisible: null
 };
 
 const $ = (id) => document.getElementById(id);
+
+function setHtml(id, html) {
+  const el = $(id);
+  if (el._html === html) return;
+  el._html = html;
+  el.innerHTML = html;
+}
+
+function serverNow() {
+  return Date.now() + state.clockOffset;
+}
+
+function cleanError(error, fallback) {
+  return String(error?.message || fallback).replace(/^Error invoking remote method '[^']+': (Error: )?/, '');
+}
 
 function show(name) {
   for (const screen of screens) {
@@ -65,7 +83,11 @@ function connect(url) {
     });
     ws.addEventListener('message', (event) => onMessage(JSON.parse(event.data)));
     ws.addEventListener('close', () => {
-      if (state.game?.phase === 'playing') toast('Connexion perdue.');
+      if (state.socket !== ws) return;
+      state.socket = null;
+      if (state.game?.phase === 'ended') return;
+      toast('Connexion au salon perdue.');
+      leaveRoom();
     });
   });
 }
@@ -77,12 +99,14 @@ async function onMessage(msg) {
     send({
       type: 'join',
       name: state.settings.playerName,
-      ownedGames: ownedIds()
+      ownedGames: ownedIds(),
+      code: state.joinCode
     });
     return;
   }
   if (msg.type === 'error') {
     toast(msg.error);
+    if (!state.game) await leaveRoom();
     return;
   }
   if (msg.type === 'launch_game') {
@@ -93,24 +117,26 @@ async function onMessage(msg) {
     await window.pain.applyMalus(msg.malus);
     return;
   }
-  if (msg.type === 'force_reset_malus') {
-    await window.pain.resetMalus();
-    return;
-  }
+  if (msg.type === 'force_reset_malus') return;
   if (msg.type === 'state') {
     state.game = msg.state;
+    if (msg.state.now) state.clockOffset = msg.state.now - Date.now();
     state.server = msg.server || state.server;
     const me = msg.state.players.find((p) => p.id === state.playerId);
-    if (me) await window.pain.syncMalus(me.activeMalus || []);
-    window.pain.updateOverlayHud({ players: msg.state.players, phase: msg.state.phase });
-    window.pain.setOverlayVisible(msg.state.phase === 'playing');
+    const playing = msg.state.phase === 'playing';
+    if (state.overlayVisible !== playing) {
+      state.overlayVisible = playing;
+      window.pain.setOverlayVisible(playing);
+    }
+    window.pain.updateOverlayHud({ players: msg.state.players.map(({ name, timeMs, eliminated }) => ({ name, timeMs, eliminated })), phase: msg.state.phase });
     render();
+    if (me) window.pain.syncMalus(me.activeMalus || []);
   }
 }
 
 function renderScan() {
   const scanGames = state.scan?.games || [];
-  $('scan-list').innerHTML = scanGames.map((game) => {
+  setHtml('scan-list', scanGames.map((game) => {
     const checked = game.type === 'web' || ownedIds().includes(game.id) || game.owned;
     const disabled = game.type === 'web' ? 'disabled' : '';
     return `
@@ -125,7 +151,7 @@ function renderScan() {
         </div>
       </label>
     `;
-  }).join('');
+  }).join(''));
 }
 
 function collectOwnedFromUi() {
@@ -136,14 +162,18 @@ function collectOwnedFromUi() {
 
 function renderLobby() {
   const game = state.game;
-  $('lobby-players').innerHTML = (game?.players || []).map((p) => `
+  setHtml('lobby-players', (game?.players || []).map((p) => `
     <article class="player-card">
       <strong>${p.name}</strong>
       <div class="muted">${p.isHost ? 'Hôte' : 'Joueur'} · ${p.ownedGames.length} jeux</div>
     </article>
-  `).join('');
+  `).join(''));
   $('room-ip').textContent = state.server?.urlHint || '—';
   $('room-code').textContent = state.server?.roomCode || '—';
+  const others = state.hosting ? (state.server?.rooms || []).slice(1, 4) : [];
+  $('room-alternates').textContent = others.length
+    ? `Autres réseaux : ${others.map((r) => `${r.code} (${r.address})`).join(' · ')}`
+    : '';
   const me = game?.players.find((p) => p.id === state.playerId);
   $('btn-start').classList.toggle('hidden', !me?.isHost);
   $('btn-start').disabled = (game?.players.length || 0) < 2;
@@ -152,35 +182,35 @@ function renderLobby() {
 function renderGame() {
   const game = state.game;
   const me = game.players.find((p) => p.id === state.playerId);
-  $('timers').innerHTML = game.players.map((p) => `
+  setHtml('timers', game.players.map((p) => `
     <article class="timer ${p.eliminated ? 'dead' : ''} ${p.timeMs < 60000 ? 'low' : ''}">
       <div class="who">${p.name}${p.id === state.playerId ? ' · toi' : ''}</div>
       <div class="clock">${p.eliminated ? 'OUT' : formatTime(p.timeMs)}</div>
     </article>
-  `).join('');
+  `).join(''));
 
-  $('self-card').innerHTML = me ? `
+  setHtml('self-card', me ? `
     <strong>${me.name}</strong>
     <div class="muted">Faciles: ${me.easyCompleted} · Bonus malus: ${me.malusClearsAvailable}</div>
-  ` : '';
+  ` : '');
 
   if (me?.currentTask) {
-    const left = Math.max(0, me.currentTask.cancelAvailableAt - Date.now());
-    $('task-box').innerHTML = `
+    const left = Math.max(0, me.currentTask.cancelAvailableAt - serverNow());
+    setHtml('task-box', `
       <div class="diff">${diffLabel(me.currentTask.difficulty)}</div>
       <strong>${me.currentTask.title}</strong>
       <div class="muted">${left > 0 ? `Annulation dans ${Math.ceil(left / 1000)}s` : 'Annulation disponible'}</div>
-    `;
+    `);
   } else {
-    $('task-box').innerHTML = '<span class="muted">Aucun défi en cours.</span>';
+    setHtml('task-box', '<span class="muted">Aucun défi en cours.</span>');
   }
 
   $('btn-validate').disabled = !me?.currentTask;
-  $('btn-cancel').disabled = !me?.currentTask || Date.now() < (me.currentTask.cancelAvailableAt || 0);
+  $('btn-cancel').disabled = !me?.currentTask || serverNow() < (me.currentTask.cancelAvailableAt || 0);
   $('btn-reroll').disabled = Boolean(me?.eliminated);
 
   const view = game.boardView || [];
-  $('board').innerHTML = view.map((slot, index) => {
+  setHtml('board', view.map((slot, index) => {
     const locked = slot.lockedBy && slot.lockedBy !== state.playerId;
     const mine = me?.currentTask;
     return `
@@ -188,18 +218,18 @@ function renderGame() {
         <div class="diff">${diffLabel(slot.difficulty)} · +${formatTime(slot.rewardMs || 0)}</div>
         <h3>${slot.gameName}</h3>
         <p>${slot.title}</p>
-        ${slot.replacement ? `<div class="muted">Remplacement : tu n'as pas ${slot.originalGameId}</div>` : ''}
+        ${slot.replacement ? `<div class="muted">Remplacement : tu n'as pas ${slot.originalGameName || slot.originalGameId}</div>` : ''}
         ${locked ? `<div class="lock">Jeu verrouillé</div>` : ''}
-        <button class="btn primary" data-start="${index}" ${locked || mine || me?.eliminated ? 'disabled' : ''}>Commencer</button>
+        <button class="btn primary" data-start="${index}" ${locked || slot.unavailable || mine || me?.eliminated ? 'disabled' : ''}>Commencer</button>
       </article>
     `;
-  }).join('');
+  }).join(''));
 
-  $('feed').innerHTML = [...(game.activity || [])].reverse().map((item) => `
+  setHtml('feed', [...(game.activity || [])].reverse().map((item) => `
     <div class="feed-item">${item.text}</div>
-  `).join('');
+  `).join(''));
 
-  $('validations').innerHTML = (game.pendingValidations || []).map((v) => {
+  setHtml('validations', (game.pendingValidations || []).map((v) => {
     const mine = v.playerId === state.playerId;
     const voted = v.votes?.[state.playerId];
     return `
@@ -213,18 +243,18 @@ function renderGame() {
         `}
       </div>
     `;
-  }).join('');
+  }).join(''));
 
-  $('malus-self').innerHTML = (me?.activeMalus || []).map((m) => `
+  setHtml('malus-self', (me?.activeMalus || []).map((m) => `
     <div class="malus-chip">
       <span>${m.name}</span>
       ${me.malusClearsAvailable > 0 ? `<button class="btn ghost" data-clear="${m.instanceId}">Retirer</button>` : ''}
     </div>
-  `).join('') || '<div class="muted">Aucun malus actif.</div>';
+  `).join('') || '<div class="muted">Aucun malus actif.</div>');
 
   const reward = (game.pendingRewards || [])[0];
   if (reward) openRewardModal(reward, game);
-  else if (!$('modal').dataset.lock) closeModal();
+  else if ($('modal').dataset.lock) closeModal();
 }
 
 function renderEnd() {
@@ -245,13 +275,14 @@ function render() {
     show('game');
     renderGame();
   } else if (phase === 'ended') {
+    closeModal();
     show('end');
     renderEnd();
   }
 }
 
 function openModal(html, lock = false) {
-  $('modal-card').innerHTML = html;
+  setHtml('modal-card', html);
   $('modal').classList.remove('hidden');
   $('modal').dataset.lock = lock ? '1' : '';
 }
@@ -340,6 +371,11 @@ async function installBrowserPreview() {
     launchGame: async () => true,
     hostGame: async () => ({ port: 27182, urlHint: '127.0.0.1:27182', roomCode: 'PAIN-TEST' }),
     stopHost: async () => true,
+    resolveJoin: async (input) => {
+      if (!input.includes(':')) throw new Error('Utilise le format IP:port');
+      return { address: input, code: null };
+    },
+    copyText: async (text) => navigator.clipboard?.writeText(text),
     resetMalus: async () => true,
     applyMalus: async () => true,
     syncMalus: async () => true,
@@ -374,8 +410,6 @@ $('btn-setup-done').onclick = async () => {
 $('btn-settings').onclick = openSettings;
 $('btn-reset').onclick = async () => {
   await window.pain.resetMalus();
-  send({ type: 'reset_malus' });
-  toast('Malus reset.');
 };
 
 $('btn-host').onclick = async () => {
@@ -384,37 +418,65 @@ $('btn-host').onclick = async () => {
     await window.pain.saveSettings(state.settings);
     const info = await window.pain.hostGame();
     state.hosting = true;
+    state.joinCode = null;
+    state.game = null;
     state.server = info;
     await connect(`ws://127.0.0.1:${info.port}`);
     show('lobby');
   } catch (error) {
-    toast(error.message || 'Impossible d\'héberger.');
+    toast(cleanError(error, 'Impossible d\'héberger.'));
   }
 };
 
 $('btn-join').onclick = async () => {
+  const button = $('btn-join');
+  if (button.disabled) return;
+  button.disabled = true;
+  button.textContent = 'Connexion…';
   try {
+    const target = await window.pain.resolveJoin($('join-address').value);
+    if (target.error) throw new Error(target.error);
     state.settings.playerName = $('join-name').value.trim() || 'Joueur';
     await window.pain.saveSettings(state.settings);
-    const address = $('join-address').value.trim();
-    if (!address.includes(':')) throw new Error('Utilise le format IP:port');
-    await connect(`ws://${address}`);
+    state.joinCode = target.code;
+    state.game = null;
+    await connect(`ws://${target.address}`);
     show('lobby');
   } catch (error) {
-    toast(error.message || 'Impossible de rejoindre.');
+    toast(cleanError(error, 'Impossible de rejoindre.'));
+  } finally {
+    button.disabled = false;
+    button.textContent = 'Rejoindre';
   }
+};
+$('join-address').addEventListener('keydown', (event) => {
+  if (event.key === 'Enter') $('btn-join').click();
+});
+$('btn-copy-code').onclick = async () => {
+  if (!state.server?.roomCode) return;
+  await window.pain.copyText(state.server.roomCode);
+  toast(`Code ${state.server.roomCode} copié.`);
 };
 
 $('btn-start').onclick = () => send({ type: 'start' });
-$('btn-leave').onclick = async () => {
-  state.socket?.close();
-  if (state.hosting) await window.pain.stopHost();
-  state.hosting = false;
+async function leaveRoom() {
+  const socket = state.socket;
+  state.socket = null;
+  socket?.close();
   state.game = null;
+  state.joinCode = null;
+  state.overlayVisible = false;
   window.pain.setOverlayVisible(false);
+  window.pain.syncMalus([]);
+  closeModal();
   show('home');
-};
-$('btn-back-home').onclick = $('btn-leave').onclick;
+  if (state.hosting) {
+    state.hosting = false;
+    await window.pain.stopHost();
+  }
+}
+$('btn-leave').onclick = leaveRoom;
+$('btn-back-home').onclick = leaveRoom;
 $('btn-reroll').onclick = () => send({ type: 'reroll' });
 $('btn-validate').onclick = () => send({ type: 'validate' });
 $('btn-cancel').onclick = () => send({ type: 'cancel_challenge' });
@@ -440,6 +502,7 @@ document.body.addEventListener('click', async (event) => {
 
   const hardMalus = event.target.closest('[data-hard-malus]');
   if (hardMalus) {
+    document.querySelectorAll('[data-hard-malus]').forEach((el) => el.classList.toggle('selected', el === hardMalus));
     $('modal').dataset.hardMalus = hardMalus.dataset.hardMalus;
     $('modal').dataset.reward = hardMalus.dataset.reward;
     $('hard-targets').classList.remove('hidden');
@@ -477,7 +540,10 @@ setInterval(() => {
 
 boot().then(() => {
   window.pain.on('malus:received', (malus) => toast(`Malus reçu : ${malus.name}`));
-  window.pain.on('malus:reset', () => toast('Malus reset.'));
+  window.pain.on('malus:reset', () => {
+    send({ type: 'reset_malus' });
+    toast('Malus reset.');
+  });
 }).catch((error) => {
   toast(error.message || String(error));
 });

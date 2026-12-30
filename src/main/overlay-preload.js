@@ -10,5 +10,6 @@ contextBridge.exposeInMainWorld('overlayApi', {
   },
   setInteractive: (interactive) => ipcRenderer.send('overlay:interactive', interactive),
   resetMalus: () => ipcRenderer.invoke('malus:reset'),
-  hudState: (state) => ipcRenderer.send('overlay:hud-from-main', state)
+  loadSound: (name) => ipcRenderer.invoke('overlay:sound', name),
+  watchCursor: (on) => ipcRenderer.send('overlay:watch-cursor', on)
 });
