@@ -235,7 +235,8 @@ function renderGame() {
     return `
       <div class="validation">
         <strong>${v.playerName}</strong> a validé « ${v.title} »
-        ${mine ? '<div class="muted">En attente des autres joueurs…</div>' : `
+        <div class="muted">Récompense déjà accordée. Sans contestation, c’est accepté.</div>
+        ${mine ? '<div class="muted">Tu peux déjà choisir ton malus.</div>' : `
           <div class="row">
             <button class="btn ghost" data-contest="${v.id}" data-oppose="0" ${voted ? 'disabled' : ''}>Accepter</button>
             <button class="btn danger" data-contest="${v.id}" data-oppose="1" ${voted ? 'disabled' : ''}>Contester</button>

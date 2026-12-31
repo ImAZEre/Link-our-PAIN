@@ -37,7 +37,9 @@ Si la connexion échoue, autorise l'application dans le pare-feu de l'hôte (por
 - **Commencer** lance le jeu et le verrouille pour les autres joueurs.
 - **Annuler** est possible après 30 secondes, sans pénalité.
 - **Reroll** coûte 30 secondes et renouvelle le tableau.
-- **Valider** ajoute le temps immédiatement. Les autres ont 20 secondes pour contester : si la majorité est contre, le temps est repris.
+- **Valider** termine le défi tout de suite : le temps est ajouté, et pour un défi moyen ou difficile le choix du malus s’ouvre immédiatement.
+- Les autres ont 20 secondes pour contester. Si personne ne fait rien, la validation est acceptée.
+- Si la majorité conteste, le temps est repris et le malus envoyé est annulé.
 
 | Difficulté | Temps gagné | Bonus |
 | --- | --- | --- |

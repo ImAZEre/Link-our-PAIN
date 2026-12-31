@@ -1,16 +1,14 @@
-Première version jouable de Link our PAIN, le Battle Royale multi-jeux pour 2 à 4 joueurs.
+Link our PAIN 1.0.1.
+
+## Changement
+
+- Valider un défi le termine tout de suite : le temps est ajouté, et le choix du malus s’ouvre immédiatement pour un défi moyen ou difficile.
+- Si personne ne conteste pendant 20 secondes, la validation est acceptée.
+- Si la majorité conteste, le temps est repris et le malus envoyé est annulé.
 
 ## Téléchargement
 
 - **Windows** : `win-setup.exe` (installeur) ou `win-portable.exe` (sans installation).
 - **Linux** : `.AppImage` (toutes distributions) ou `.deb` (Debian, Ubuntu).
 
-## Contenu
-
-- 363 défis sur 15 jeux et 98 malus visuels, sonores, souris et système.
-- Rejoindre un salon avec un code `PAIN-XXXX-XXXX`.
-- Malus souris et filtres d'écran natifs sur Hyprland, prise en charge partielle des autres bureaux Wayland.
-- Vrais bruitages (CC0) et voix de commentateur en français.
-- **F8** pour retirer tous les malus en cours de partie.
-
-Les joueurs doivent être sur le même réseau local ou le même VPN. Consulte le README pour la compatibilité des malus selon le système.
+Les joueurs doivent être sur le même réseau local ou le même VPN.

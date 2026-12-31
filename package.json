@@ -1,7 +1,7 @@
 {
   "name": "link-our-pain",
   "productName": "Link our PAIN",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Battle Royale Multi-Jeux — timer de survie, défis et malus entre 2 et 4 joueurs.",
   "main": "src/main/main.js",
   "author": {

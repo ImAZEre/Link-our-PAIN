@@ -51,6 +51,53 @@ describe('GameEngine', () => {
     assert.equal(engine.getPlayer('a').easyCompleted, 1);
   });
 
+  it('opens the malus choice as soon as a medium task is validated', () => {
+    const engine = makeEngine();
+    const player = engine.getPlayer('a');
+    player.currentTask = {
+      challengeId: 'manual-medium',
+      gameId: 'snake',
+      difficulty: 'medium',
+      title: 'Défi moyen',
+      rewardMs: 10 * 60 * 1000,
+      startedAt: Date.now(),
+      cancelAvailableAt: Date.now()
+    };
+    engine.validateChallenge('a');
+    assert.equal(engine.pendingRewards.length, 1);
+    assert.equal(engine.pendingRewards[0].playerId, 'a');
+    const reward = engine.pendingRewards[0];
+    const applied = engine.chooseMediumReward('a', reward.id, 'choose_target', { targetId: 'b' });
+    assert.equal(applied.cancelled, false);
+    assert.equal(engine.getPlayer('b').activeMalus.length, 1);
+    engine.pendingValidations[0].expiresAt = Date.now() - 1;
+    engine.tick(Date.now(), 250);
+    assert.equal(engine.getPlayer('b').activeMalus.length, 1);
+    assert.equal(engine.pendingValidations[0].success, true);
+  });
+
+  it('cancels the sent malus when the validation is contested', () => {
+    const engine = makeEngine();
+    const player = engine.getPlayer('a');
+    player.currentTask = {
+      challengeId: 'manual-hard',
+      gameId: 'snake',
+      difficulty: 'hard',
+      title: 'Défi difficile',
+      rewardMs: 15 * 60 * 1000,
+      startedAt: Date.now(),
+      cancelAvailableAt: Date.now()
+    };
+    engine.validateChallenge('a');
+    const reward = engine.pendingRewards[0];
+    engine.chooseHardReward('a', reward.id, reward.drawnMalus[0].id, 'b');
+    assert.equal(engine.getPlayer('b').activeMalus.length, 1);
+    engine.contest('b', engine.pendingValidations[0].id, true);
+    assert.equal(engine.getPlayer('b').activeMalus.length, 0);
+    assert.equal(engine.pendingRewards.length, 0);
+    assert.ok(engine.getPlayer('a').timeMs < 10 * 60 * 1000 + 15 * 60 * 1000);
+  });
+
   it('reverts time if the other player contests in a duel', () => {
     const engine = makeEngine();
     engine.startChallenge('a', 0);

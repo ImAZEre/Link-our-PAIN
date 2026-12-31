@@ -205,6 +205,9 @@ class GameEngine {
     player.currentTask = null;
     this.pendingValidations.push(validation);
     this.pushActivity(`${player.name} valide « ${task.title} » (+${formatTime(timeGained)}). Contestation ouverte.`);
+    // The task counts as finished right away: rewards and malus choice open now.
+    // A majority contest later takes the time back and cancels the malus.
+    this.grantValidationRewards(validation);
     return validation;
   }
 
@@ -264,6 +267,11 @@ class GameEngine {
     if (idx < 0) throw new Error('Malus introuvable.');
     const [removed] = player.activeMalus.splice(idx, 1);
     player.malusClearsAvailable -= 1;
+    const grant = this.pendingValidations.find((v) => !v.resolved && v.playerId === playerId && v.grantedClear && !v.clearSpent);
+    if (grant) {
+      grant.clearSpent = true;
+      grant.clearedMalus = removed;
+    }
     this.pushActivity(`${player.name} supprime le malus « ${removed.name} ».`);
     return removed;
   }
@@ -406,10 +414,33 @@ class GameEngine {
       events.push({ type: 'validation_failed', validationId: validation.id });
       return;
     }
+    // Silence is acceptance: if nobody contests before the deadline, the task stays validated.
     if (now >= validation.expiresAt || allVoted) {
       this.succeedValidation(validation);
       events.push({ type: 'validation_ok', validationId: validation.id, playerId: validation.playerId });
     }
+  }
+
+  grantValidationRewards(validation) {
+    const player = this.getPlayer(validation.playerId);
+    if (!player || player.eliminated || validation.granted) return;
+    validation.granted = true;
+    if (validation.difficulty === 'easy') {
+      player.easyCompleted += 1;
+      if (player.easyCompleted % 2 === 0) {
+        player.malusClearsAvailable += 1;
+        validation.grantedClear = true;
+        this.pushActivity(`${player.name} gagne un bonus : supprimer 1 malus actif.`);
+      }
+      return;
+    }
+    this.pendingRewards.push({
+      id: uid('rew'),
+      playerId: player.id,
+      validationId: validation.id,
+      difficulty: validation.difficulty,
+      drawnMalus: this.drawMalus(validation.difficulty)
+    });
   }
 
   succeedValidation(validation) {
@@ -418,22 +449,6 @@ class GameEngine {
     const player = this.getPlayer(validation.playerId);
     if (!player || player.eliminated) return;
     this.pushActivity(`Validation confirmée pour ${player.name}.`);
-    if (validation.difficulty === 'easy') {
-      player.easyCompleted += 1;
-      if (player.easyCompleted % 2 === 0) {
-        player.malusClearsAvailable += 1;
-        this.pushActivity(`${player.name} gagne un bonus : supprimer 1 malus actif.`);
-      }
-      return;
-    }
-    const intensity = validation.difficulty === 'hard' ? 'heavy' : null;
-    const drawn = this.drawMalus(validation.difficulty, intensity);
-    this.pendingRewards.push({
-      id: uid('rew'),
-      playerId: player.id,
-      difficulty: validation.difficulty,
-      drawnMalus: drawn
-    });
   }
 
   failValidation(validation, reason) {
@@ -442,10 +457,35 @@ class GameEngine {
     const player = this.getPlayer(validation.playerId);
     if (player) {
       player.timeMs = Math.max(0, player.timeMs - validation.timeGained);
-      this.pushActivity(`Validation de ${player.name} annulée (${reason}). Temps retiré.`);
+      this.undoValidationRewards(validation, player);
+      this.pushActivity(`Validation de ${player.name} annulée (${reason}). Temps et malus retirés.`);
       if (player.timeMs <= 0) this.eliminate(player, 'contestation');
     }
     this.checkWinner();
+  }
+
+  undoValidationRewards(validation, player) {
+    if (!validation.granted) return;
+    validation.granted = false;
+    this.pendingRewards = this.pendingRewards.filter((r) => r.validationId !== validation.id);
+    if (validation.difficulty === 'easy') {
+      player.easyCompleted = Math.max(0, player.easyCompleted - 1);
+      if (validation.grantedClear) {
+        if (validation.clearSpent && validation.clearedMalus && !player.eliminated) {
+          player.activeMalus.push(validation.clearedMalus);
+        } else if (player.malusClearsAvailable > 0) {
+          player.malusClearsAvailable -= 1;
+        }
+      }
+    }
+    const sent = validation.sentMalus;
+    if (!sent) return;
+    const target = this.getPlayer(sent.targetId);
+    if (!target || target.eliminated) return;
+    if (sent.instanceId) target.activeMalus = target.activeMalus.filter((m) => m.instanceId !== sent.instanceId);
+    for (const instance of sent.removed || []) {
+      if (!target.activeMalus.some((m) => m.instanceId === instance.instanceId)) target.activeMalus.push(instance);
+    }
   }
 
   drawMalus(difficulty) {
@@ -457,7 +497,16 @@ class GameEngine {
 
   applyChosenMalus(reward, malus, targetId) {
     const target = this.requireAlive(targetId);
+    const before = [...target.activeMalus];
     const applied = this.stackMalus(target, malus);
+    const validation = this.pendingValidations.find((v) => v.id === reward.validationId);
+    if (validation) {
+      validation.sentMalus = {
+        targetId,
+        instanceId: applied.cancelled ? null : applied.malus.instanceId,
+        removed: before.filter((m) => !target.activeMalus.some((cur) => cur.instanceId === m.instanceId))
+      };
+    }
     const source = this.getPlayer(reward.playerId);
     this.pushActivity(`${source?.name || 'Un joueur'} envoie « ${malus.name} » à ${target.name}.`);
     this.finishReward(reward);
